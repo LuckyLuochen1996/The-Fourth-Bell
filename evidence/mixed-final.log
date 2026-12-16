@@ -1,0 +1,680 @@
+mixed 1 1 dying 3 7 7 0 0 0 0 000 000 undefined
+mixed 2 1 dying 3 7 14 1 1 0 0 000 000 undefined
+mixed 3 1 dying 3 19 33 1 1 1 1 000 000 2625.05
+mixed 4 1 dying 3 17 50 2 2 2 2 000 000 562.8
+mixed 5 1 dying 3 17 67 3 3 4 3 000 000 2250.96
+mixed 6 1 won 3 49 116 4 4 4 5 000 000 undefined
+mixed 7 1 dying 3 17 133 4 4 4 5 000 110 2241.16
+mixed 8 1 dying 3 14 147 4 4 4 5 100 111 592.922
+mixed 9 1 dying 3 19 166 4 4 4 5 110 111 1854.3
+mixed 10 1 won 1 37 203 4 4 4 5 110 111 undefined
+mixed 11 1 dying 3 17 220 6 7 6 7 111 111 1394.594
+mixed 12 1 won 1 41 261 7 7 8 7 111 111 undefined
+mixed 13 1 dying 3 23 284 10 10 10 10 111 111 579.704
+mixed 14 1 won 0 38 322 11 11 10 11 111 111 undefined
+mixed 15 1 won 0 43 365 12 12 12 12 111 111 undefined
+mixed 16 1 won 1 40 405 13 13 14 14 111 111 undefined
+mixed 17 2 won 0 72 477 15 15 15 15 111 111 undefined
+mixed 18 2 won 0 62 539 17 18 17 17 111 111 undefined
+mixed 19 2 won 0 64 603 20 20 19 19 111 111 undefined
+mixed 20 2 won 0 66 669 21 21 21 21 111 111 undefined
+mixed 21 3 won 0 94 763 22 22 22 22 111 111 undefined
+mixed 22 3 won 0 72 835 23 23 24 24 111 111 undefined
+mixed 23 3 won 0 72 907 25 25 25 25 111 111 undefined
+mixed 24 3 won 0 72 979 26 26 26 26 111 111 undefined
+mixed 25 3 won 0 72 1051 27 27 28 27 111 111 undefined
+mixed 26 3 won 0 72 1123 29 28 28 29 111 111 undefined
+mixed 27 3 won 0 83 1206 30 30 30 29 111 111 undefined
+mixed 28 3 won 0 83 1289 30 31 31 31 111 111 undefined
+mixed 29 3 won 0 94 1383 32 31 31 31 111 111 undefined
+mixed 30 3 won 0 83 1466 32 32 33 32 111 111 undefined
+mixed 31 3 won 0 111 1577 33 33 33 33 111 111 undefined
+mixed 32 4 won 0 124 1701 34 34 34 34 111 111 undefined
+mixed 33 4 dying 0 12 1713 34 35 34 34 111 114 244.552
+mixed 34 4 won 0 92 1805 34 35 34 34 111 114 undefined
+mixed 35 4 won 0 92 1897 35 35 34 34 113 114 undefined
+mixed 36 4 won 0 92 1989 35 35 34 35 114 114 undefined
+mixed 37 4 won 0 92 2081 35 36 36 35 114 114 undefined
+mixed 38 4 won 0 92 2173 37 36 36 37 114 114 undefined
+mixed 39 4 dying 0 12 2185 37 37 38 37 114 114 9745.18
+mixed 40 4 won 0 92 2277 37 38 38 37 114 114 undefined
+mixed 41 4 dying 0 12 2289 38 38 38 39 114 114 2806.3
+mixed 42 4 won 0 92 2381 38 39 38 39 114 114 undefined
+mixed 43 4 won 0 92 2473 40 39 39 39 114 114 undefined
+mixed 44 4 won 0 96 2569 40 40 40 40 114 114 undefined
+mixed 45 4 won 0 96 2665 41 41 40 40 114 114 undefined
+mixed 46 4 won 0 96 2761 41 41 41 41 114 114 undefined
+mixed 47 4 won 0 104 2865 42 42 41 41 114 114 undefined
+mixed 48 4 won 0 104 2969 42 42 42 42 114 114 undefined
+mixed 49 4 won 0 104 3073 43 43 42 42 114 114 undefined
+mixed 50 4 won 0 96 3169 43 43 43 43 114 114 undefined
+mixed 51 4 won 0 104 3273 43 44 43 44 114 114 undefined
+mixed 52 4 won 0 104 3377 44 44 44 44 114 114 undefined
+mixed 53 4 won 0 96 3473 44 45 44 45 114 114 undefined
+mixed 54 4 won 0 96 3569 45 45 44 45 114 114 undefined
+mixed 55 4 won 0 96 3665 45 45 46 45 114 114 undefined
+mixed 56 4 won 0 104 3769 46 46 46 45 114 114 undefined
+mixed 57 4 won 0 104 3873 46 46 46 47 114 114 undefined
+mixed 58 4 won 0 104 3977 47 47 46 47 114 114 undefined
+play 82 276 843 4410 true
+V gun won 401 undefined 205 16.87
+mixed 59 5 won 0 205 4182 47 47 48 47 114 114 undefined
+play 82 276 870 4410 true
+V blade dying 0 7105.353 36 22.92
+mixed 60 5 dying 0 36 4218 48 48 48 47 114 115 7105.353
+play 82 276 870 4410 true
+V gun won 428 undefined 161 20.26
+mixed 61 5 won 0 161 4379 48 48 48 47 114 115 undefined
+play 82 276 870 4410 true
+V blade dying 0 15884.509 36 21.60
+mixed 62 5 dying 0 36 4415 48 48 48 48 115 115 15884.509
+play 82 276 885 4410 true
+V gun won 443 undefined 161 20.05
+mixed 63 5 won 0 161 4576 48 49 48 48 115 115 undefined
+play 82 276 885 4410 true
+V blade dying 0 6131.152 36 23.60
+mixed 64 5 dying 0 36 4612 49 49 49 49 115 115 6131.152
+play 82 276 900 4410 true
+V gun won 458 undefined 161 19.44
+mixed 65 5 won 0 161 4773 49 50 49 49 115 115 undefined
+play 82 276 900 4410 true
+V blade dying 0 7782.8 36 21.87
+mixed 66 5 dying 0 36 4809 50 50 50 50 115 115 7782.8
+play 82 276 900 4410 true
+V gun won 458 undefined 161 17.65
+mixed 67 5 won 0 161 4970 50 50 50 50 115 115 undefined
+play 82 276 915 4410 true
+V blade won 107 undefined 161 23.48
+mixed 68 5 won 0 161 5131 50 51 50 51 115 115 undefined
+play 82 276 915 4410 true
+V gun won 473 undefined 161 17.14
+mixed 69 5 won 0 161 5292 51 51 50 51 115 115 undefined
+play 82 276 915 4410 true
+V blade dying 0 7113.049 36 21.87
+mixed 70 5 dying 0 36 5328 51 51 52 51 115 115 7113.049
+play 82 276 915 4410 true
+V gun won 473 undefined 161 16.87
+mixed 71 5 won 0 161 5489 51 51 52 51 115 115 undefined
+play 82 276 930 4410 true
+V blade won 122 undefined 161 23.06
+mixed 72 5 won 0 161 5650 51 52 52 52 115 115 undefined
+play 82 276 930 4410 true
+V gun won 488 undefined 161 16.87
+mixed 73 5 won 0 161 5811 52 52 52 52 115 115 undefined
+play 82 276 945 4410 true
+V blade won 5 undefined 161 22.69
+mixed 74 5 won 0 161 5972 52 53 52 53 115 115 undefined
+play 82 276 945 4410 true
+V gun won 503 undefined 161 16.52
+mixed 75 5 won 0 161 6133 53 53 52 53 115 115 undefined
+play 82 276 945 4410 true
+V blade won 305 undefined 161 21.59
+mixed 76 5 won 0 161 6294 53 53 54 53 115 115 undefined
+play 82 276 960 4410 true
+V gun won 518 undefined 161 15.77
+mixed 77 5 won 0 161 6455 53 54 54 53 115 115 undefined
+play 82 276 960 4410 true
+V blade won 320 undefined 161 21.59
+mixed 78 5 won 0 161 6616 54 54 54 54 115 115 undefined
+play 82 276 975 4410 true
+V gun won 533 undefined 161 15.88
+mixed 79 5 won 0 161 6777 54 55 54 55 115 115 undefined
+play 82 276 975 4410 true
+V blade won 167 undefined 161 20.44
+mixed 80 5 won 0 161 6938 55 55 54 55 115 115 undefined
+play 82 276 1020 4280 true
+V gun won 696 undefined 319 20.42
+mixed 81 6 won 0 319 7257 55 55 56 55 115 115 undefined
+play 82 276 1040 4280 true
+V blade won 59 undefined 235 20.76
+mixed 82 6 won 0 235 7492 55 55 56 55 115 116 undefined
+play 82 276 1040 4280 true
+V gun won 716 undefined 226 23.33
+mixed 83 6 won 0 226 7718 55 55 56 55 116 116 undefined
+play 82 276 1056 4280 true
+V blade won 305 undefined 235 21.33
+mixed 84 6 won 0 235 7953 56 56 56 55 116 116 undefined
+play 82 276 1072 4280 true
+V gun won 748 undefined 226 22.19
+mixed 85 6 won 0 226 8179 56 57 56 57 116 116 undefined
+play 82 276 1072 4280 true
+V blade won 321 undefined 235 20.68
+mixed 86 6 won 0 235 8414 57 57 57 57 116 116 undefined
+play 82 276 1088 4280 true
+V gun won 764 undefined 226 21.82
+mixed 87 6 won 0 226 8640 58 58 57 57 116 116 undefined
+play 82 276 1088 4280 true
+V blade won 337 undefined 226 19.42
+mixed 88 6 won 0 226 8866 58 58 58 58 116 116 undefined
+play 82 276 1104 4280 true
+V gun won 780 undefined 235 21.46
+mixed 89 6 won 0 235 9101 59 59 58 58 116 116 undefined
+play 82 276 1120 4280 true
+V blade won 369 undefined 235 18.75
+mixed 90 6 won 0 235 9336 59 60 59 59 116 116 undefined
+play 82 276 1120 4280 true
+V gun won 796 undefined 235 21.29
+mixed 91 6 won 0 235 9571 60 60 59 60 116 116 undefined
+play 82 276 1120 4280 true
+V blade won 579 undefined 253 19.42
+mixed 92 6 won 0 253 9824 60 60 60 60 116 116 undefined
+play 82 276 1136 4280 true
+V gun won 974 undefined 253 20.17
+mixed 93 6 won 0 253 10077 60 61 60 61 116 116 undefined
+play 82 276 1136 4280 true
+V blade won 595 undefined 253 18.75
+mixed 94 6 won 0 253 10330 61 61 60 61 116 116 undefined
+play 82 276 1136 4280 true
+V gun won 974 undefined 253 19.81
+mixed 95 6 won 0 253 10583 61 61 61 61 116 116 undefined
+play 82 276 1152 4280 true
+V blade won 611 undefined 253 18.75
+mixed 96 6 won 0 253 10836 61 62 61 61 116 116 undefined
+play 82 276 1152 4280 true
+V gun won 990 undefined 253 19.44
+mixed 97 6 won 0 253 11089 62 62 61 61 116 116 undefined
+play 82 276 1152 4280 true
+V blade won 611 undefined 253 16.91
+mixed 98 6 won 0 253 11342 62 62 62 62 116 116 undefined
+play 82 276 1168 4280 true
+V gun won 1006 undefined 253 19.44
+mixed 99 6 won 0 253 11595 62 63 62 62 116 116 undefined
+play 82 276 1168 4280 true
+V blade won 627 undefined 253 16.82
+mixed 100 6 won 0 253 11848 63 63 62 62 116 116 undefined
+play 82 276 1168 4280 true
+V gun won 1006 undefined 253 18.89
+mixed 101 6 won 0 253 12101 63 63 62 63 116 116 undefined
+play 82 276 1213 4560 true
+V blade won 265 undefined 475 21.29
+mixed 102 7 won 0 475 12576 63 63 64 63 116 116 undefined
+play 82 276 1241 4560 true
+V gun won 849 undefined 340 23.92
+mixed 103 7 won 0 340 12916 63 63 64 63 116 117 undefined
+play 82 276 1258 4560 true
+V blade won 52 undefined 340 28.39
+mixed 104 7 won 0 340 13256 63 64 64 63 116 117 undefined
+play 82 276 1258 4560 true
+V gun won 1062 undefined 340 22.64
+mixed 105 7 won 0 340 13596 63 64 64 63 117 117 undefined
+play 82 276 1258 4560 true
+V blade won 52 undefined 340 28.39
+mixed 106 7 won 0 340 13936 64 64 64 63 117 117 undefined
+play 82 276 1258 4560 true
+V gun won 1062 undefined 340 22.11
+mixed 107 7 won 0 340 14276 64 64 64 65 117 117 undefined
+play 82 276 1275 4560 true
+V blade won 245 undefined 340 28.52
+mixed 108 7 won 0 340 14616 64 65 65 65 117 117 undefined
+play 82 276 1275 4560 true
+V gun won 1079 undefined 340 21.64
+mixed 109 7 won 0 340 14956 65 65 65 65 117 117 undefined
+play 82 276 1292 4560 true
+V blade won 262 undefined 340 28.52
+mixed 110 7 won 0 340 15296 65 66 65 66 117 117 undefined
+play 82 276 1292 4560 true
+V gun won 1096 undefined 340 21.52
+mixed 111 7 won 0 340 15636 66 66 65 66 117 117 undefined
+play 82 276 1292 4560 true
+V blade won 262 undefined 355 28.37
+mixed 112 7 won 0 355 15991 66 66 67 66 117 117 undefined
+play 82 276 1309 4560 true
+V gun won 1113 undefined 340 21.04
+mixed 113 7 won 0 340 16331 66 67 67 67 117 117 undefined
+play 82 276 1309 4560 true
+V blade won 279 undefined 355 27.23
+mixed 114 7 won 0 355 16686 67 67 67 67 117 117 undefined
+play 82 276 1326 4560 true
+V gun won 1130 undefined 340 21.05
+mixed 115 7 won 0 340 17026 68 68 67 67 117 117 undefined
+play 82 276 1326 4560 true
+V blade won 214 undefined 340 27.96
+mixed 116 7 won 0 340 17366 68 68 68 68 117 117 undefined
+play 82 276 1343 4560 true
+V gun won 1147 undefined 340 20.80
+mixed 117 7 won 0 340 17706 68 69 68 68 117 117 undefined
+play 82 276 1343 4560 true
+V blade won 313 undefined 340 27.32
+mixed 118 7 won 0 340 18046 69 69 68 69 117 117 undefined
+play 82 276 1360 4560 true
+V gun won 1164 undefined 340 20.66
+mixed 119 7 won 0 340 18386 69 70 69 69 117 117 undefined
+play 82 276 1360 4560 true
+V blade won 402 undefined 355 27.32
+mixed 120 7 won 0 355 18741 70 70 69 69 117 117 undefined
+play 82 276 1360 4560 true
+V gun won 910 undefined 355 16.08
+mixed 121 7 won 0 355 19096 70 70 70 70 117 117 undefined
+play 82 276 1377 4560 true
+V blade won 419 undefined 355 27.32
+mixed 122 7 won 0 355 19451 70 71 70 70 117 117 undefined
+play 82 276 1377 4560 true
+V gun won 927 undefined 355 16.20
+mixed 123 7 won 0 355 19806 70 71 70 71 117 117 undefined
+play 82 276 1377 4560 true
+V blade won 419 undefined 355 27.32
+mixed 124 7 won 0 355 20161 70 71 70 71 117 117 undefined
+play 82 276 1377 4560 true
+V gun won 927 undefined 355 16.01
+mixed 125 7 won 0 355 20516 71 71 70 71 117 117 undefined
+play 82 276 1377 4560 true
+V blade won 615 undefined 355 26.50
+mixed 126 7 won 0 355 20871 71 71 71 71 117 117 undefined
+play 82 276 1394 4560 true
+V gun won 920 undefined 355 15.77
+mixed 127 7 won 0 355 21226 71 72 71 71 117 117 undefined
+play 82 276 1394 4560 true
+V blade won 412 undefined 355 25.92
+mixed 128 7 won 0 355 21581 71 72 71 72 117 117 undefined
+play 82 276 1394 4560 true
+V gun won 920 undefined 355 15.66
+mixed 129 7 won 0 355 21936 71 72 72 72 117 117 undefined
+play 82 276 1411 4560 true
+V blade won 649 undefined 355 26.30
+mixed 130 7 won 0 355 22291 71 73 72 72 117 117 undefined
+play 82 276 1411 4560 true
+V gun won 937 undefined 355 15.54
+mixed 131 7 won 0 355 22646 71 73 72 73 117 117 undefined
+play 82 276 1411 4560 true
+V blade won 649 undefined 355 26.10
+mixed 132 7 won 0 355 23001 71 73 72 73 117 117 undefined
+play 82 276 1456 4740 true
+V gun won 1456 undefined 795 17.72
+mixed 133 8 won 0 795 23796 72 73 72 73 117 117 undefined
+play 82 276 1494 4740 true
+V blade won 112 undefined 595 27.59
+mixed 134 8 won 0 595 24391 73 73 73 73 117 117 undefined
+play 82 276 1512 4740 true
+V gun won 1328 undefined 570 21.96
+mixed 135 8 won 0 570 24961 73 74 73 73 117 117 undefined
+play 82 276 1512 4740 true
+V blade won 130 undefined 595 27.05
+mixed 136 8 won 0 595 25556 74 74 73 74 117 117 undefined
+play 82 276 1512 4740 true
+V gun won 1328 undefined 595 21.57
+mixed 137 8 won 0 595 26151 74 74 74 74 117 117 undefined
+play 82 276 1530 4740 true
+V blade won 454 undefined 570 26.57
+mixed 138 8 won 0 570 26721 74 75 74 75 117 117 undefined
+play 82 276 1530 4740 true
+V gun won 1530 undefined 570 21.59
+mixed 139 8 won 0 570 27291 75 75 74 75 117 117 undefined
+play 82 276 1530 4740 true
+V blade won 454 undefined 570 26.42
+mixed 140 8 won 0 570 27861 75 75 75 75 117 117 undefined
+play 82 276 1548 4740 true
+V gun won 1548 undefined 595 20.79
+mixed 141 8 won 0 595 28456 75 76 75 76 117 117 undefined
+play 82 276 1548 4740 true
+V blade won 288 undefined 570 26.27
+mixed 142 8 won 0 570 29026 76 76 75 76 117 117 undefined
+play 82 276 1548 4740 true
+V gun won 1548 undefined 570 20.56
+mixed 143 8 won 0 570 29596 76 76 76 76 117 117 undefined
+play 82 276 1566 4740 true
+V blade won 538 undefined 570 25.48
+mixed 144 8 won 0 570 30166 77 77 76 76 117 117 undefined
+play 82 276 1566 4740 true
+V gun won 1566 undefined 570 20.57
+mixed 145 8 won 0 570 30736 77 77 76 77 117 117 undefined
+play 82 276 1566 4740 true
+V blade won 306 undefined 595 26.12
+mixed 146 8 won 0 595 31331 77 77 78 77 117 117 undefined
+play 82 276 1584 4740 true
+V gun won 1584 undefined 570 20.07
+mixed 147 8 won 0 570 31901 77 78 78 77 117 117 undefined
+play 82 276 1584 4740 true
+V blade won 252 undefined 595 24.73
+mixed 148 8 won 0 595 32496 78 78 78 77 117 117 undefined
+play 82 276 1584 4740 true
+V gun won 1584 undefined 595 20.05
+mixed 149 8 won 0 595 33091 78 78 78 79 117 117 undefined
+play 82 276 1602 4740 true
+V blade won 270 undefined 570 24.43
+mixed 150 8 won 0 570 33661 78 79 78 79 117 117 undefined
+play 82 276 1602 4740 true
+V gun won 1602 undefined 595 18.56
+mixed 151 8 won 0 595 34256 79 79 79 79 117 117 undefined
+play 82 276 1620 4740 true
+V blade won 772 undefined 570 24.43
+mixed 152 8 won 0 570 34826 79 80 79 79 117 117 undefined
+play 82 276 1620 4740 true
+V gun won 1620 undefined 595 18.44
+mixed 153 8 won 0 595 35421 80 80 79 79 117 117 undefined
+play 82 276 1665 4780 true
+V blade won 788 undefined 1520 27.73
+mixed 154 9 won 0 1520 36941 80 80 80 80 117 117 undefined
+play 82 276 1729 4780 true
+V gun won 1035 undefined 1028 27.69
+mixed 155 9 won 0 1028 37969 80 81 80 81 117 117 undefined
+play 82 276 1729 4780 true
+V blade won 1127 undefined 1028 37.00
+mixed 156 9 won 0 1028 38997 81 81 80 81 117 117 undefined
+play 82 276 1729 4780 true
+V gun won 1035 undefined 1028 27.22
+mixed 157 9 won 0 1028 40025 81 81 81 81 117 117 undefined
+play 82 276 1748 4780 true
+V blade won 1146 undefined 1160 37.32
+mixed 158 9 won 0 1160 41185 81 82 81 81 117 117 undefined
+play 82 276 1748 4780 true
+V gun won 1054 undefined 1160 27.11
+mixed 159 9 won 0 1160 42345 82 82 81 81 117 117 undefined
+play 82 276 1748 4780 true
+V blade won 603 undefined 1028 36.02
+mixed 160 9 won 0 1028 43373 82 82 82 82 117 117 undefined
+play 82 276 1767 4780 true
+V gun won 1073 undefined 1160 27.01
+mixed 161 9 won 0 1160 44533 82 83 82 82 117 117 undefined
+play 82 276 1767 4780 true
+V blade won 1051 undefined 1028 34.65
+mixed 162 9 won 0 1028 45561 83 83 82 82 117 117 undefined
+play 82 276 1767 4780 true
+V gun won 1049 undefined 1028 25.54
+mixed 163 9 won 0 1028 46589 83 83 83 83 117 117 undefined
+play 82 276 1786 4780 true
+V blade won 1070 undefined 1028 34.39
+mixed 164 9 won 0 1028 47617 83 84 83 83 117 117 undefined
+play 82 276 1786 4780 true
+V gun won 1092 undefined 1160 26.67
+mixed 165 9 won 0 1160 48777 84 84 83 83 117 117 undefined
+play 82 276 1786 4780 true
+V blade won 459 undefined 1160 32.66
+mixed 166 9 won 0 1160 49937 84 84 84 84 117 117 undefined
+play 82 276 1805 4780 true
+V gun won 1111 undefined 1160 26.55
+mixed 167 9 won 0 1160 51097 84 85 84 84 117 117 undefined
+play 82 276 1805 4780 true
+V blade won 478 undefined 1160 32.33
+mixed 168 9 won 0 1160 52257 85 85 84 84 117 117 undefined
+play 82 276 1805 4780 true
+V gun won 1111 undefined 1204 26.43
+mixed 169 9 won 0 1204 53461 85 85 85 85 117 117 undefined
+play 82 276 1824 4780 true
+V blade won 292 undefined 1160 31.89
+mixed 170 9 won 0 1160 54621 85 86 85 85 117 117 undefined
+play 82 276 1824 4780 true
+V gun won 1106 undefined 1204 24.75
+mixed 171 9 won 0 1204 55825 86 86 85 86 117 117 undefined
+play 82 276 1824 4780 true
+V blade won 268 undefined 1204 30.32
+mixed 172 9 won 0 1204 57029 86 86 86 86 117 117 undefined
+play 82 276 1843 4780 true
+V gun won 1149 undefined 1160 26.17
+mixed 173 9 won 0 1160 58189 86 87 86 87 117 117 undefined
+play 82 276 1843 4780 true
+V blade won 263 undefined 1160 29.32
+mixed 174 9 won 0 1160 59349 87 87 86 87 117 117 undefined
+play 82 276 1843 4780 true
+V gun won 1351 undefined 1160 24.52
+mixed 175 9 won 0 1160 60509 87 87 87 87 117 117 undefined
+play 82 276 1862 4780 true
+V blade won 306 undefined 1160 30.00
+mixed 176 9 won 0 1160 61669 88 88 87 87 117 117 undefined
+play 82 276 1862 4780 true
+V gun won 1346 undefined 1204 23.70
+mixed 177 9 won 0 1204 62873 88 88 87 88 117 117 undefined
+play 82 276 1862 4780 true
+V blade won 282 undefined 1204 29.22
+mixed 178 9 won 0 1204 64077 88 88 89 88 117 117 undefined
+play 82 276 1881 4780 true
+V gun won 1365 undefined 1204 23.58
+mixed 179 9 won 0 1204 65281 88 89 89 88 117 117 undefined
+play 82 276 1881 4780 true
+V blade won 529 undefined 1204 28.92
+mixed 180 9 won 0 1204 66485 89 89 89 89 117 117 undefined
+play 82 276 1900 4780 true
+V gun won 1384 undefined 1160 23.70
+mixed 181 9 won 0 1160 67645 89 90 89 89 117 117 undefined
+play 82 276 1900 4780 true
+V blade won 656 undefined 1204 28.62
+mixed 182 9 won 0 1204 68849 89 90 89 89 117 118 undefined
+play 82 276 1900 4780 true
+V gun won 1384 undefined 1160 23.70
+mixed 183 9 won 0 1160 70009 89 90 89 89 118 118 undefined
+play 82 276 1900 4780 true
+V blade won 542 undefined 1160 29.35
+mixed 184 9 won 0 1160 71169 89 90 89 89 118 119 undefined
+play 82 276 1900 4780 true
+V gun won 1384 undefined 1160 23.58
+mixed 185 9 won 0 1160 72329 90 90 89 89 118 119 undefined
+play 82 276 1900 4780 true
+V blade won 440 undefined 1204 32.82
+mixed 186 9 won 0 1204 73533 90 90 89 90 118 119 undefined
+play 82 276 1945 5010 true
+V gun dying 0 156840.58 240 31.88
+mixed 187 10 dying 0 240 73773 90 90 90 90 118 119 156840.58
+play 82 276 1945 5010 true
+V blade dying 0 30729.147 240 46.72
+mixed 188 10 dying 0 240 74013 90 90 90 90 118 119 30729.147
+play 82 276 1900 4780 true
+V gun won 1900 undefined 1248 19.27
+mixed 189 9 won 0 1248 75261 90 90 90 90 118 119 undefined
+play 82 276 1945 5010 true
+V gun dying 0 101753.481 320 30.47
+mixed 190 10 dying 0 320 75581 90 90 90 90 119 119 101753.481
+play 82 276 1945 5010 true
+V gun dying 0 161656.935 240 31.88
+mixed 191 10 dying 0 240 75821 90 90 90 90 119 119 161656.935
+play 82 276 1900 4780 true
+V blade won 440 undefined 1248 32.82
+mixed 192 9 won 0 1248 77069 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V blade dying 0 82537.35 320 43.37
+mixed 193 10 dying 0 320 77389 90 90 90 90 119 119 82537.35
+play 82 276 1945 5010 true
+V gun dying 0 120364.669 320 31.63
+mixed 194 10 dying 0 320 77709 90 90 90 90 119 119 120364.669
+play 82 276 1900 4780 true
+V gun won 1900 undefined 1248 18.88
+mixed 195 9 won 0 1248 78957 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V blade dying 0 85038.803 240 43.34
+mixed 196 10 dying 0 240 79197 90 90 90 90 119 119 85038.803
+play 82 276 1945 5010 true
+V blade dying 0 85388.55 240 43.37
+mixed 197 10 dying 0 240 79437 90 90 90 90 119 119 85388.55
+play 82 276 1900 4780 true
+V blade won 440 undefined 1204 32.82
+mixed 198 9 won 0 1204 80641 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V gun dying 0 106066.864 400 30.36
+mixed 199 10 dying 0 400 81041 90 90 90 90 119 119 106066.864
+play 82 276 1945 5010 true
+V blade dying 0 105346.95 320 43.37
+mixed 200 10 dying 0 320 81361 90 90 90 90 119 119 105346.95
+play 82 276 1900 4780 true
+V gun won 1900 undefined 1204 20.26
+mixed 201 9 won 0 1204 82565 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V gun dying 0 134784.835 240 30.83
+mixed 202 10 dying 0 240 82805 90 90 90 90 119 119 134784.835
+play 82 276 1945 5010 true
+V gun dying 0 123746.509 240 31.65
+mixed 203 10 dying 0 240 83045 90 90 90 90 119 119 123746.509
+play 82 276 1900 4780 true
+V blade won 440 undefined 1204 32.82
+mixed 204 9 won 0 1204 84249 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V blade dying 0 37610.043 240 46.63
+mixed 205 10 dying 0 240 84489 90 90 90 90 119 119 37610.043
+play 82 276 1945 5010 true
+V gun dying 0 251612.038 240 24.80
+mixed 206 10 dying 0 240 84729 90 90 90 90 119 119 251612.038
+play 82 276 1900 4780 true
+V gun won 1900 undefined 1204 20.26
+mixed 207 9 won 0 1204 85933 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V blade dying 0 88239.75 320 43.37
+mixed 208 10 dying 0 320 86253 90 90 90 90 119 119 88239.75
+play 82 276 1945 5010 true
+V blade dying 0 87890.003 240 43.34
+mixed 209 10 dying 0 240 86493 90 90 90 90 119 119 87890.003
+play 82 276 1900 4780 true
+V blade won 440 undefined 1204 32.82
+mixed 210 9 won 0 1204 87697 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V gun dying 0 100139.421 320 30.82
+mixed 211 10 dying 0 320 88017 90 90 90 90 119 119 100139.421
+play 82 276 1945 5010 true
+V blade dying 0 25026.747 320 46.72
+mixed 212 10 dying 0 320 88337 90 90 90 90 119 119 25026.747
+play 82 276 1900 4780 true
+V gun won 1900 undefined 1204 20.26
+mixed 213 9 won 0 1204 89541 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V gun dying 0 247769.038 240 24.80
+mixed 214 10 dying 0 240 89781 90 90 90 90 119 119 247769.038
+play 82 276 1945 5010 true
+V gun dying 0 247384.738 320 24.80
+mixed 215 10 dying 0 320 90101 90 90 90 90 119 119 247384.738
+play 82 276 1900 4780 true
+V blade won 440 undefined 1248 32.49
+mixed 216 9 won 0 1248 91349 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V blade dying 0 33580.347 320 46.72
+mixed 217 10 dying 0 320 91669 90 90 90 90 119 119 33580.347
+play 82 276 1945 5010 true
+V gun dying 0 103828.701 240 30.59
+mixed 218 10 dying 0 240 91909 90 90 90 90 119 119 103828.701
+play 82 276 1900 4780 true
+V gun won 1900 undefined 1204 20.26
+mixed 219 9 won 0 1204 93113 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V blade dying 0 91919.699 320 43.98
+mixed 220 10 dying 0 320 93433 90 90 90 90 119 119 91919.699
+play 82 276 1945 5010 true
+V blade dying 0 76485.203 320 43.34
+mixed 221 10 dying 0 320 93753 90 90 90 90 119 119 76485.203
+play 82 276 1900 4780 true
+V blade won 440 undefined 1204 32.82
+mixed 222 9 won 0 1204 94957 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V gun dying 0 148957.82 320 33.12
+mixed 223 10 dying 0 320 95277 90 90 90 90 119 119 148957.82
+play 82 276 1945 5010 true
+V blade dying 0 30729.147 240 46.72
+mixed 224 10 dying 0 240 95517 90 90 90 90 119 119 30729.147
+play 82 276 1900 4780 true
+V gun won 1900 undefined 1248 18.88
+mixed 225 9 won 0 1248 96765 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V gun dying 0 119046.981 320 30.24
+mixed 226 10 dying 0 320 97085 90 90 90 90 119 119 119046.981
+play 82 276 1945 5010 true
+V gun dying 0 259298.038 240 24.80
+mixed 227 10 dying 0 240 97325 90 90 90 90 119 119 259298.038
+play 82 276 1900 4780 true
+V blade won 440 undefined 1248 32.49
+mixed 228 9 won 0 1248 98573 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V blade dying 0 13902.283 320 46.48
+mixed 229 10 dying 0 320 98893 90 90 90 90 119 119 13902.283
+play 82 276 1945 5010 true
+V gun dying 0 100532.944 320 30.71
+mixed 230 10 dying 0 320 99213 90 90 90 90 119 119 100532.944
+play 82 276 1900 4780 true
+V gun won 1900 undefined 1204 20.26
+mixed 231 9 won 0 1204 100417 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V blade dying 0 47836.347 320 46.72
+mixed 232 10 dying 0 320 100737 90 90 90 90 119 119 47836.347
+play 82 276 1945 5010 true
+V blade dying 0 33580.347 240 46.72
+mixed 233 10 dying 0 240 100977 90 90 90 90 119 119 33580.347
+play 82 276 1900 4780 true
+V blade won 440 undefined 1204 32.82
+mixed 234 9 won 0 1204 102181 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V gun dying 0 258529.438 320 24.80
+mixed 235 10 dying 0 320 102501 90 90 90 90 119 119 258529.438
+play 82 276 1945 5010 true
+V blade dying 0 85388.55 240 43.37
+mixed 236 10 dying 0 240 102741 90 90 90 90 119 119 85388.55
+play 82 276 1900 4780 true
+V gun won 1900 undefined 1204 20.26
+mixed 237 9 won 0 1204 103945 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V gun dying 0 100302.364 240 30.94
+mixed 238 10 dying 0 240 104185 90 90 90 90 119 119 100302.364
+play 82 276 1945 5010 true
+V gun dying 0 126436.609 240 31.65
+mixed 239 10 dying 0 240 104425 90 90 90 90 119 119 126436.609
+play 82 276 1900 4780 true
+V blade won 440 undefined 1204 32.49
+mixed 240 9 won 0 1204 105629 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V blade dying 0 82187.603 240 43.34
+mixed 241 10 dying 0 240 105869 90 90 90 90 119 119 82187.603
+play 82 276 1945 5010 true
+V gun dying 0 114358.521 240 30.82
+mixed 242 10 dying 0 240 106109 90 90 90 90 119 119 114358.521
+play 82 276 1900 4780 true
+V gun won 1900 undefined 1204 20.26
+mixed 243 9 won 0 1204 107313 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V blade dying 0 96793.35 320 43.37
+mixed 244 10 dying 0 320 107633 90 90 90 90 119 119 96793.35
+play 82 276 1945 5010 true
+V blade dying 0 85038.803 320 43.34
+mixed 245 10 dying 0 320 107953 90 90 90 90 119 119 85038.803
+play 82 276 1900 4780 true
+V blade won 440 undefined 1204 32.49
+mixed 246 9 won 0 1204 109157 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V gun dying 0 125964.381 320 30.24
+mixed 247 10 dying 0 320 109477 90 90 90 90 119 119 125964.381
+play 82 276 1945 5010 true
+V blade dying 0 30729.147 320 46.72
+mixed 248 10 dying 0 320 109797 90 90 90 90 119 119 30729.147
+play 82 276 1900 4780 true
+V gun won 1900 undefined 1248 18.88
+mixed 249 9 won 0 1248 111045 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V gun dying 0 256607.938 240 24.80
+mixed 250 10 dying 0 240 111285 90 90 90 90 119 119 256607.938
+play 82 276 1945 5010 true
+V gun dying 0 109909.864 240 30.94
+mixed 251 10 dying 0 240 111525 90 90 90 90 119 119 109909.864
+play 82 276 1900 4780 true
+V blade won 440 undefined 1248 32.82
+mixed 252 9 won 0 1248 112773 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V blade dying 0 36431.547 400 46.72
+mixed 253 10 dying 0 400 113173 90 90 90 90 119 119 36431.547
+play 82 276 1945 5010 true
+V gun dying 0 263909.638 240 24.80
+mixed 254 10 dying 0 240 113413 90 90 90 90 119 119 263909.638
+play 82 276 1900 4780 true
+V gun won 1900 undefined 1204 20.26
+mixed 255 9 won 0 1204 114617 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V blade dying 0 36431.547 320 46.72
+mixed 256 10 dying 0 320 114937 90 90 90 90 119 119 36431.547
+play 82 276 1945 5010 true
+V blade dying 0 19324.347 320 46.72
+mixed 257 10 dying 0 320 115257 90 90 90 90 119 119 19324.347
+play 82 276 1900 4780 true
+V blade won 440 undefined 1248 32.82
+mixed 258 9 won 0 1248 116505 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V gun dying 0 124515.109 240 31.65
+mixed 259 10 dying 0 240 116745 90 90 90 90 119 119 124515.109
+play 82 276 1945 5010 true
+V blade dying 0 22175.547 320 46.72
+mixed 260 10 dying 0 320 117065 90 90 90 90 119 119 22175.547
+play 82 276 1900 4780 true
+V gun won 1900 undefined 1204 20.26
+mixed 261 9 won 0 1204 118269 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V gun dying 0 252380.638 240 24.80
+mixed 262 10 dying 0 240 118509 90 90 90 90 119 119 252380.638
+play 82 276 1945 5010 true
+V gun dying 0 107604.064 240 30.94
+mixed 263 10 dying 0 240 118749 90 90 90 90 119 119 107604.064
+play 82 276 1900 4780 true
+V blade won 440 undefined 1248 32.49
+mixed 264 9 won 0 1248 119997 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V blade won 5 undefined 2540 47.08
+mixed 265 10 won 0 2540 122537 90 90 90 90 119 119 undefined
+END mixed 10 122537 48177

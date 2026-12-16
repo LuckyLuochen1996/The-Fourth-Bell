@@ -1,0 +1,130 @@
+--- clean-verify ---
+
+> fernfall-nightshift@0.59.1 verify
+> node scripts/run.cjs verify
+
+PASS node_modules\typescript\bin\tsc --noEmit
+PASS build.cjs
+PASS baseline: runtime sources, art, offline HTML, 48 Android assets
+Patrol and expedition seed: 20261216
+PASS checks/smoke53.mjs All eight paths passed with fixed traits, blade alone, gun alone and gun + pulse
+PASS checks/v52-embers.mjs Ember impact, heat limits, pause, pulse, side rooms, boss ground wave and restart verified
+PASS ../../tests/reactions.mjs Six fatal poses, incoming direction, unchanged enemy state, pause, cleanup and ice impact passed
+PASS ../../tests/partners.mjs Three staggered casts, high ice shot, cover, dead allies and six independent looks passed
+PASS ../../tests/lantern.mjs 24 checkpoints, airborne and pit deaths, side room rollback, rewards, profile, corruption and storag
+PASS checks/v52-growth.mjs Relics, drafts, rollback, shield, reload, burn, lethal ticks, input, motion and camera parity passed
+PASS ../../tests/audit.mjs PASS touch shield and crouch upgrades share a tile without duplication
+PASS checks/v52-treasure.mjs 48 jumps across eight layouts, rollback, reload, repeated kills, unique relics, both elites and vict
+PASS ../../tests/forge.mjs Nine tiers, stats, magazine stacking, reload, shot damage, cuts, gating, costs, persistence and fail
+PASS checks/elements53.mjs Element collision both ways, cast timing, immunity, cooldown, burn, six hits, progression, revive, e
+PASS checks/v52-detours.mjs 48 detour traversals via inputs, pickups, return bridges, restart, partial retreats and death rollba
+PASS ../../tests/eclipse.mjs cosmetic milestones, new-run reset and opt-out passed
+PASS ../../tests/expedition.mjs Locked gates, lamp deaths, no duplicate kills or loot, main route isolation passed
+PASS ../../tests/depth.mjs Legacy checkpoints, invalid saves, locked routes, wrong attacks, reward rollback, survey, shortcuts,
+PASS ../../tests/return.mjs Node activation, saved fog, boss defeat/retry, refreshed approaches, legacy arena saves and both wol
+PASS checks/v52-ward.mjs Guard timing both sides, ground wave, spikes, pause, roll, open arenas and four enemy mechanics pass
+PASS checks/awakening53.mjs Tracking through windup, committed flight and both independent lava vents passed
+PASS checks/patrol53.mjs cleared ridge 1 15 324
+PASS checks/v52-theatre.mjs Backstage latches, restored scenery and retry credit passed
+PASS checks/v52-stage-duel.mjs blade won 105 undefined undefined true 24.1833333333326
+PASS ../../tests/bank-resume.mjs 4 chapters x guard/revive, pending ore rollback, death deposit deduplication, backup recovery passed
+PASS checks/four-run53.mjs {"path":"ridge","blade":true,"retries":0,"mode":"won","ore":[63,171,344,480],"hp":665,"shield":0,"le
+PASS ../../tests/ore.mjs dual 30 910
+PASS checks/v52-valley.mjs blade won 76 undefined undefined true 20.249999999999492
+PASS ../../tests/valley-high.mjs play 3555.099999999877 7 []
+PASS checks/v52-pass-save.mjs 80 mastery modifiers passed
+PASS checks/v52-bloom.mjs Honey lamps, traits, shield, paid kills, boss death and one-time settlement passed
+PASS ../../tests/bloom-high.mjs play 3850.8999999998455 7 []
+PASS checks/v52-harbor.mjs 70 guard heal, fifth hit, switching and single extra jump passed
+PASS ../../tests/harbor-high.mjs play 4010.6999999998284 7 []
+PASS checks/v52-cloud.mjs Drum, wheel, guard window and cooldown, full rewards passed
+PASS ../../tests/cloud-high.mjs play 4100.799999999819 7 []
+PASS checks/v52-zenith.mjs Tier 9 90 passed
+PASS checks/v52-finale.mjs Dragon, vault order [ 1, 2 ] factor 0.8 passed
+PASS checks/v52-roster.mjs }
+PASS ../../tests/high-ground.mjs 28 arena crossings, floor waves, damage and roll immunity passed
+PASS ../../tests/stage040.mjs 3 descents, no rest, rise, roll or side hits. Crane attack stays at committed target.
+PASS ../../tests/crown-high.mjs 9 10 10 4300 4298 123 7
+PASS ../../tests/layout041.mjs 698 supported points
+PASS ../../tests/phase042.mjs Floor continuity and 24-way crown burst OK
+PASS ../../tests/contact043.mjs Hurt, absorption, elemental contact, stone, wood and expiry passed
+PASS ../../tests/sky043.mjs 9 17 both ways, caches, drop-through, springs
+PASS ../../tests/fair044.mjs Wave occlusion and sword edge OK
+PASS ../../tests/damage045.mjs Shield, immunity, overkill, burn, phase, pause, expiry, room change OK
+PASS checks/v52-combat046.mjs 90 metal 108 2 0.000 0 1 0 0
+PASS ../../tests/foe047.mjs Frontal brace and existing opening OK
+PASS checks/v52-boss047.mjs {"n":10,"title":"白霜龙冕","hp":450000,"first":145,"attack":1,"awake":450000,"reward":2300,"residual":[0
+PASS ../../tests/tactics0471.mjs elite 10 [ 3, 0, 3 ]
+PASS ../../tests/survey048.mjs Street death, bank, restart and dedup OK
+PASS ../../tests/sound049.mjs 10 chapters, 30 full score cycles and 20 combat layers verified
+PASS 50/50
+PASS checks/chain.cjs PASS held chain, skill extension and landing input expiry
+PASS checks/ten.cjs 60 live AI sequences
+PASS cooldown.cjs true 3 960 OK
+PASS checks/progression.cjs 10 false 450000 won 1650 { first: 0, boss: 1650 }
+--- clean-growth ---
+
+> fernfall-nightshift@0.59.1 growth
+> node scripts/run.cjs growth
+
+PASS checks/progression.cjs 10 false 450000 won 1650 { first: 0, boss: 1650 }
+PASS checks/campaign.cjs END mixed 4 1780 1
+--- clean-crown ---
+
+> fernfall-nightshift@0.59.1 crown
+> node scripts/run.cjs crown
+
+PASS checks/drivers.cjs
+PASS checks/crown.cjs END 10
+--- browser ---
+PASS build.cjs
+PASS baseline: runtime sources, art, offline HTML, 48 Android assets
+PASS controls.cjs PASS remap, preferences, simulated gamepad, pause, independent trip, field forge
+PASS growth.cjs PASS false
+PASS legacy.cjs PASS legacy 2 [ true, true, false ]
+--- visuals ---
+PASS poses.cjs ]
+PASS visual.cjs 10 true [ 9, 199.3175510204082, 95 ]
+PASS checks/sheet.cjs
+PASS checks/landscape.cjs pass 1024 768 557
+--- audio ---
+PASS recover.cjs PASS visibility simulation, suspended audio, resume and manual pause
+--- mobile ---
+PASS build.cjs
+PASS baseline: runtime sources, art, offline HTML, 48 Android assets
+PASS checks/mobile59.cjs android/app/src/main/assets PASS split Android assets, no external requests, back stack, focus loss, reload
+--- endings ---
+PASS simulation.cjs
+PASS ending.cjs PASS legacy, victory, skip, replay, reload, no duplicated rewards 3
+--- performance ---
+PASS build.cjs
+PASS baseline: runtime sources, art, offline HTML, 48 Android assets
+PASS checks/live.cjs }
+--- android ---
+
+> fernfall-nightshift@0.59.1 android
+> node scripts/run.cjs android
+
+PASS build.cjs
+PASS baseline: runtime sources, art, offline HTML, 48 Android assets
+ע: �й���ϸ��Ϣ, ��ʹ�� -Xlint:deprecation ���±��롣
+����Ϊ���¶������� 2,048 λRSA��Կ�Ժ���ǩ��֤�� (SHA256withRSA) (��Ч��Ϊ 3,650 ��):
+	 CN=Local Review
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+--- seed trials ---
+seed 20261216 0
+seed 20261215 0
+seed 1 0
+seed 20261216 0
+seed 20261215 0
+seed 1 0
+--- original failure excerpts ---
+FAILED 2 hidden 沉星熔炉 dying 364.1999999999985 276 ["dying",550,0,1]
+AssertionError [ERR_ASSERTION]: ["dying",580,0,1]

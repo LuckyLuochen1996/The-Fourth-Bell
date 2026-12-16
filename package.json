@@ -1,0 +1,38 @@
+{
+  "name": "fernfall-nightshift",
+  "private": true,
+  "version": "0.59.1",
+  "scripts": {
+    "doctor": "node scripts/run.cjs doctor",
+    "build": "node scripts/run.cjs build",
+    "check": "node scripts/run.cjs check",
+    "test": "node scripts/run.cjs test",
+    "quick": "node scripts/run.cjs quick",
+    "combat": "node scripts/run.cjs combat",
+    "growth": "node scripts/run.cjs growth",
+    "routes": "node scripts/run.cjs routes",
+    "visuals": "node scripts/run.cjs visuals",
+    "browser": "node scripts/run.cjs browser",
+    "audio": "node scripts/run.cjs audio",
+    "endings": "node scripts/run.cjs endings",
+    "performance": "node scripts/run.cjs performance",
+    "android": "node scripts/run.cjs android",
+    "assets": "node scripts/run.cjs assets",
+    "mobile": "node scripts/run.cjs mobile",
+    "verify": "node scripts/run.cjs verify",
+    "crown": "node scripts/run.cjs crown",
+    "start": "node scripts/run.cjs serve"
+  },
+  "dependencies": {
+    "phaser": "3.90.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "playwright": "1.64.1",
+    "sharp": "0.34.5",
+    "typescript": "5.8.3"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

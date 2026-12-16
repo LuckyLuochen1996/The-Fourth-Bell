@@ -1,0 +1,38 @@
+#campA{margin:auto;padding:0;border:0;width:min(calc(100vw - env(safe-area-inset-left) - env(safe-area-inset-right)),calc((100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom))*1.7768));max-width:none;max-height:none;aspect-ratio:1672/941;overflow:hidden;container-type:inline-size;background:#061321;color:#ffeac0;font-family:"Microsoft YaHei",sans-serif}
+#campA::backdrop{background:#030910}
+#vista,#sheet{position:absolute;inset:0;width:100%;height:100%}
+#campA button{position:relative;font:bold 1.8cqw "Microsoft YaHei",sans-serif;color:inherit;letter-spacing:.06em;touch-action:manipulation;padding:0}
+#campA header,#campA footer{position:absolute;width:100%;display:flex;align-items:center;gap:1cqw;padding:0 2.4cqw;height:13%;background:linear-gradient(#030d1bfa,#041523ba,transparent);font-size:1.85cqw;font-weight:bold}
+#campA header{top:0;padding-bottom:1.2cqw}
+#campA strong{font-size:2.8cqw;letter-spacing:.12em;text-shadow:0 2px 4px #000}
+#stock{margin-left:auto;background:#06111fc9;padding:.6em 1em;border-bottom:1px solid #b7935e}
+#stock i,#stock em{font: bold 2.3cqw Georgia;color:#76ffea}
+#stock em{color:#ffbd63}
+#campA footer{bottom:0;height:19%;background:linear-gradient(transparent,#041323de 48%,#030d19);gap:.4cqw}
+#campA footer button,#goHome,#campA .spot b,#sheet button{background:#061928ed;border:1px solid #d3a564;box-shadow:inset 0 0 0 .24cqw #081320,inset 0 0 0 .32cqw #816642;padding:0 1.4cqw;min-height:5cqw}
+#campA #prev,#campA #next{font:3.6cqw/1 Georgia;width:5.4cqw}
+#campA #depart{margin-left:auto;font-size:3.1cqw;min-height:7cqw;width:27%;background:linear-gradient(#91ffed,#39e5cd);color:#061927;clip-path:polygon(5% 0,100% 0,100% 72%,94% 100%,0 100%,0 28%);box-shadow:inset 0 0 0 .35cqw #53caba,inset 0 0 0 .48cqw #18323a}
+#depart small{display:block;font-size:1.5cqw}
+#campA .spot,#campA #campGuard,#campA #shelf{position:absolute;top:37%;width:21%;height:34%;left:4%;display:flex;align-items:start;justify-content:center}
+#campA .spot b{display:flex;align-items:center;gap:.8cqw;min-height:4cqw;clip-path:polygon(6% 0,94% 0,100% 25%,100% 75%,94% 100%,6% 100%,0 75%,0 25%)}
+#campA .spot b:before,#campA .spot b:after{content:'◆';font-size:.88cqw;color:#ffc36e}
+#campA #rail{left:64%;top:38%}
+#campA #shelf{left:25%;width:14%;top:49.5%;height:15%}
+#campA #campGuard{left:40.6%;width:17%;height:30%;top:41%}
+#campA canvas{pointer-events:none;position:absolute;width:100%;height:auto;top:0}
+#campA #campGuard canvas{width:206%;left:-53%;top:auto;bottom:-2%}
+#campA button:is(:hover,:focus-visible){filter:brightness(1.27) drop-shadow(0 0 .55cqw #94ffe9);color:white}
+#sheet{display:grid;place-items:center;background:#01081796}
+#sheet article{width:60%;max-height:87%;overflow:auto;padding:2.4cqw 3cqw;background:linear-gradient(130deg,#132a39,#04101e);border:.23cqw double #d2a664;box-shadow:0 1cqw 6cqw #000;font-size:1.85cqw;line-height:1.65}
+#sheet h2{font-size:2.8cqw;margin:0 0 1cqw}
+#sheet #dismiss{float:right}
+#sheet button{width:100%;margin:.38cqw 0}
+#sheet #dismiss{width:auto}
+#sheet button.pick{width:48%;margin-right:2%}
+#sheet .active{color:#69ffde}
+#sheet p{margin:1.3cqw 0}
+#campA canvas{height:auto!important;image-rendering:auto}
+#campA #campGuard canvas{width:206%!important}
+#sheet article,#sheet article *{touch-action:pan-y}
+
+

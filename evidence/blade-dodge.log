@@ -1,0 +1,653 @@
+blade 1 1 dying 3 18 18 0 0 0 0 000 000 3132.372
+blade 2 1 dying 3 6 24 1 1 1 2 000 000 undefined
+blade 3 1 dying 3 7 31 1 1 1 2 000 000 undefined
+blade 4 1 dying 3 6 37 2 2 1 2 000 000 undefined
+blade 5 1 dying 3 16 53 2 3 2 2 000 000 1348.64
+blade 6 1 dying 3 18 71 3 3 3 3 000 000 1084.32
+blade 7 1 won 1 49 120 5 5 3 5 000 000 undefined
+blade 8 1 won 3 41 161 5 5 3 5 000 110 undefined
+blade 9 1 won 2 37 198 5 5 3 5 110 111 undefined
+blade 10 1 won 1 37 235 6 6 5 7 111 111 undefined
+blade 11 1 won 1 41 276 9 9 7 9 111 111 undefined
+blade 12 1 won 1 39 315 11 11 8 11 111 111 undefined
+blade 13 1 won 0 39 354 12 13 9 13 111 111 undefined
+blade 14 1 won 0 42 396 14 14 10 14 111 111 undefined
+blade 15 1 won 0 39 435 15 15 12 16 111 111 undefined
+blade 16 1 won 0 40 475 17 17 12 17 111 111 undefined
+blade 17 2 won 0 78 553 18 18 14 19 111 111 undefined
+blade 18 2 won 0 62 615 20 21 16 21 111 111 undefined
+blade 19 2 won 0 64 679 22 22 17 21 111 111 undefined
+blade 20 2 won 0 66 745 23 23 17 23 111 111 undefined
+blade 21 2 won 0 64 809 24 24 19 25 111 111 undefined
+blade 22 2 won 0 64 873 26 26 19 25 111 111 undefined
+blade 23 2 won 0 66 939 27 27 20 27 111 111 undefined
+blade 24 2 won 0 66 1005 28 28 21 28 111 111 undefined
+blade 25 3 won 0 105 1110 29 29 22 29 111 111 undefined
+blade 26 3 won 0 75 1185 31 30 23 31 111 111 undefined
+blade 27 3 won 0 80 1265 31 32 24 31 111 111 undefined
+blade 28 3 won 0 75 1340 32 32 24 33 111 111 undefined
+blade 29 3 won 0 83 1423 33 33 25 33 111 111 undefined
+blade 30 3 won 0 83 1506 34 34 25 34 111 111 undefined
+blade 31 3 won 0 83 1589 35 35 26 35 111 111 undefined
+blade 32 3 won 0 83 1672 36 36 27 35 111 111 undefined
+blade 33 3 won 0 83 1755 36 37 27 37 111 111 undefined
+blade 34 3 won 0 105 1860 38 37 28 37 111 111 undefined
+blade 35 3 won 0 102 1962 38 39 29 39 111 111 undefined
+blade 36 3 won 0 152 2114 40 40 29 39 111 111 undefined
+blade 37 3 won 0 130 2244 40 41 31 41 111 111 undefined
+blade 38 3 won 0 157 2401 42 41 31 41 111 111 undefined
+blade 39 3 won 0 155 2556 42 42 33 42 111 111 undefined
+blade 40 3 won 0 163 2719 43 43 33 43 111 111 undefined
+blade 41 3 won 0 163 2882 44 44 33 44 111 111 undefined
+blade 42 3 won 0 171 3053 45 45 33 45 111 111 undefined
+blade 43 4 won 0 132 3185 46 46 34 46 111 111 undefined
+blade 44 4 won 0 96 3281 46 46 35 46 111 114 undefined
+blade 45 4 won 0 92 3373 46 46 35 46 114 114 undefined
+blade 46 4 won 0 92 3465 46 47 36 46 114 114 undefined
+blade 47 4 won 0 96 3561 47 47 36 47 114 114 undefined
+blade 48 4 won 0 92 3653 47 48 36 48 114 114 undefined
+blade 49 4 won 0 96 3749 48 48 37 48 114 114 undefined
+blade 50 4 won 0 96 3845 48 49 37 49 114 114 undefined
+blade 51 4 won 0 96 3941 49 49 38 49 114 114 undefined
+blade 52 4 won 0 96 4037 49 50 40 49 114 114 undefined
+blade 53 4 won 0 104 4141 50 50 40 49 114 114 undefined
+blade 54 4 won 0 96 4237 50 50 40 51 114 114 undefined
+blade 55 4 won 0 96 4333 50 51 40 51 114 114 undefined
+blade 56 4 won 0 96 4429 50 52 40 51 114 114 undefined
+blade 57 4 won 0 104 4533 50 52 40 52 114 114 undefined
+blade 58 4 won 0 104 4637 50 53 40 52 114 114 undefined
+blade 59 4 won 0 96 4733 50 53 40 53 114 114 undefined
+blade 60 4 won 0 104 4837 50 54 40 53 114 114 undefined
+blade 61 4 won 0 96 4933 50 54 40 54 114 114 undefined
+blade 62 4 won 0 96 5029 50 55 40 54 114 114 undefined
+blade 63 4 won 0 96 5125 50 55 40 55 114 114 undefined
+blade 64 4 won 0 104 5229 50 55 42 55 114 114 undefined
+blade 65 4 won 0 104 5333 51 55 42 55 114 114 undefined
+blade 66 4 won 0 104 5437 51 56 42 55 114 114 undefined
+blade 67 4 won 0 104 5541 51 56 42 56 114 114 undefined
+blade 68 4 won 0 104 5645 51 57 42 56 114 114 undefined
+blade 69 4 won 0 104 5749 52 57 42 56 114 114 undefined
+blade 70 4 won 0 104 5853 52 57 42 57 114 114 undefined
+blade 71 4 won 0 104 5957 52 57 44 57 114 114 undefined
+blade 72 4 won 0 104 6061 52 58 44 57 114 114 undefined
+blade 73 4 won 0 104 6165 53 58 44 57 114 114 undefined
+blade 74 4 won 0 104 6269 53 58 44 58 114 114 undefined
+blade 75 4 won 0 104 6373 53 59 44 58 114 114 undefined
+blade 76 4 won 0 104 6477 53 59 44 59 114 114 undefined
+blade 77 4 won 0 104 6581 54 59 44 59 114 114 undefined
+blade 78 4 won 0 104 6685 54 60 44 59 114 114 undefined
+blade 79 4 won 0 104 6789 54 60 46 59 114 114 undefined
+play 82 276 1025 4410 true
+V blade won 385 undefined 205 18.33
+blade 80 5 won 0 205 6994 54 60 48 59 114 114 undefined
+play 82 276 1050 4410 true
+V blade won 298 undefined 161 20.40
+blade 81 5 won 0 161 7155 54 60 50 59 114 115 undefined
+play 82 276 1050 4410 true
+V blade won 298 undefined 161 20.40
+blade 82 5 won 0 161 7316 54 60 50 59 115 115 undefined
+play 82 276 1050 4410 true
+V blade won 298 undefined 161 20.40
+blade 83 5 won 0 161 7477 55 60 50 59 115 115 undefined
+play 82 276 1050 4410 true
+V blade won 222 undefined 161 19.99
+blade 84 5 won 0 161 7638 56 60 51 59 115 115 undefined
+play 82 276 1050 4410 true
+V blade won 222 undefined 161 19.99
+blade 85 5 won 0 161 7799 57 60 51 59 115 115 undefined
+play 82 276 1050 4410 true
+V blade won 298 undefined 161 20.33
+blade 86 5 won 0 161 7960 58 60 51 59 115 115 undefined
+play 82 276 1050 4410 true
+V blade won 278 undefined 161 19.88
+blade 87 5 won 0 161 8121 60 60 51 59 115 115 undefined
+play 82 276 1050 4410 true
+V blade won 298 undefined 161 20.33
+blade 88 5 won 0 161 8282 60 60 51 60 115 115 undefined
+play 82 276 1065 4410 true
+V blade won 313 undefined 161 20.33
+blade 89 5 won 0 161 8443 60 61 51 60 115 115 undefined
+play 82 276 1065 4410 true
+V blade won 425 undefined 161 17.88
+blade 90 5 won 0 161 8604 60 61 51 61 115 115 undefined
+play 82 276 1065 4410 true
+V blade won 293 undefined 161 19.73
+blade 91 5 won 0 161 8765 60 61 52 61 115 115 undefined
+play 82 276 1080 4410 true
+V blade won 308 undefined 161 19.73
+blade 92 5 won 0 161 8926 60 62 52 61 115 115 undefined
+play 82 276 1080 4410 true
+V blade won 440 undefined 161 17.74
+blade 93 5 won 0 161 9087 60 62 52 62 115 115 undefined
+play 82 276 1080 4410 true
+V blade won 440 undefined 161 17.74
+blade 94 5 won 0 161 9248 60 62 53 62 115 115 undefined
+play 82 276 1095 4410 true
+V blade won 455 undefined 161 17.74
+blade 95 5 won 0 161 9409 60 63 53 62 115 115 undefined
+play 82 276 1095 4410 true
+V blade won 455 undefined 161 18.93
+blade 96 5 won 0 161 9570 60 63 53 63 115 115 undefined
+play 82 276 1095 4410 true
+V blade won 455 undefined 161 18.93
+blade 97 5 won 0 161 9731 60 63 54 63 115 115 undefined
+play 82 276 1110 4410 true
+V blade won 470 undefined 161 18.93
+blade 98 5 won 0 161 9892 60 64 54 63 115 115 undefined
+play 82 276 1110 4410 true
+V blade won 470 undefined 161 17.88
+blade 99 5 won 0 161 10053 60 64 54 64 115 115 undefined
+play 82 276 1155 4280 true
+V blade won 614 undefined 346 15.76
+blade 100 6 won 0 346 10399 60 64 55 64 115 115 undefined
+play 82 276 1184 4280 true
+V blade won 643 undefined 235 16.91
+blade 101 6 won 0 235 10634 60 64 56 64 115 116 undefined
+play 82 276 1184 4280 true
+V blade won 643 undefined 235 16.91
+blade 102 6 won 0 235 10869 60 64 56 64 116 116 undefined
+play 82 276 1184 4280 true
+V blade won 643 undefined 226 16.82
+blade 103 6 won 0 226 11095 61 64 56 64 116 116 undefined
+play 82 276 1184 4280 true
+V blade won 643 undefined 235 16.82
+blade 104 6 won 0 235 11330 62 64 56 64 116 116 undefined
+play 82 276 1184 4280 true
+V blade won 562 undefined 235 16.67
+blade 105 6 won 0 235 11565 63 64 56 64 116 116 undefined
+play 82 276 1200 4280 true
+V blade won 578 undefined 235 16.74
+blade 106 6 won 0 235 11800 63 65 56 64 116 116 undefined
+play 82 276 1200 4280 true
+V blade won 578 undefined 235 16.74
+blade 107 6 won 0 235 12035 64 65 56 64 116 116 undefined
+play 82 276 1200 4280 true
+V blade won 659 undefined 235 16.32
+blade 108 6 won 0 235 12270 65 65 56 64 116 116 undefined
+play 82 276 1200 4280 true
+V blade won 659 undefined 235 16.02
+blade 109 6 won 0 235 12505 65 65 56 65 116 116 undefined
+play 82 276 1216 4280 true
+V blade won 675 undefined 235 16.32
+blade 110 6 won 0 235 12740 65 66 57 65 116 116 undefined
+play 82 276 1216 4280 true
+V blade won 675 undefined 235 16.32
+blade 111 6 won 0 235 12975 65 66 57 66 116 116 undefined
+play 82 276 1216 4280 true
+V blade won 675 undefined 235 16.32
+blade 112 6 won 0 235 13210 66 66 57 66 116 116 undefined
+play 82 276 1232 4280 true
+V blade won 691 undefined 235 15.61
+blade 113 6 won 0 235 13445 66 67 57 66 116 116 undefined
+play 82 276 1232 4280 true
+V blade won 691 undefined 235 15.03
+blade 114 6 won 0 235 13680 67 67 57 66 116 116 undefined
+play 82 276 1232 4280 true
+V blade won 691 undefined 235 15.61
+blade 115 6 won 0 235 13915 67 67 57 67 116 116 undefined
+play 82 276 1248 4280 true
+V blade won 707 undefined 235 15.03
+blade 116 6 won 0 235 14150 67 68 58 67 116 116 undefined
+play 82 276 1248 4280 true
+V blade won 707 undefined 235 15.03
+blade 117 6 won 0 235 14385 68 68 58 67 116 116 undefined
+play 82 276 1248 4280 true
+V blade won 707 undefined 235 15.03
+blade 118 6 won 0 235 14620 68 68 58 68 116 116 undefined
+play 82 276 1264 4280 true
+V blade won 723 undefined 235 15.03
+blade 119 6 won 0 235 14855 68 69 59 68 116 116 undefined
+play 82 276 1264 4280 true
+V blade won 804 undefined 235 15.43
+blade 120 6 won 0 235 15090 68 69 59 69 116 116 undefined
+play 82 276 1264 4280 true
+V blade won 804 undefined 244 15.28
+blade 121 6 won 0 244 15334 69 69 59 69 116 116 undefined
+play 82 276 1280 4280 true
+V blade won 739 undefined 244 14.71
+blade 122 6 won 0 244 15578 69 70 59 69 116 116 undefined
+play 82 276 1280 4280 true
+V blade won 820 undefined 271 15.28
+blade 123 6 won 0 271 15849 70 70 59 69 116 116 undefined
+play 82 276 1280 4280 true
+V blade won 820 undefined 298 14.68
+blade 124 6 won 0 298 16147 70 70 60 70 116 116 undefined
+play 82 276 1280 4280 true
+V blade won 820 undefined 298 15.28
+blade 125 6 won 0 298 16445 70 70 61 70 116 116 undefined
+play 82 276 1296 4280 true
+V blade won 836 undefined 289 14.68
+blade 126 6 won 0 289 16734 70 71 61 70 116 116 undefined
+play 82 276 1296 4280 true
+V blade won 836 undefined 298 15.28
+blade 127 6 won 0 298 17032 70 71 62 70 116 116 undefined
+play 82 276 1296 4280 true
+V blade won 836 undefined 289 15.28
+blade 128 6 won 0 289 17321 70 71 62 71 116 116 undefined
+play 82 276 1341 4560 true
+V blade won 359 undefined 520 25.10
+blade 129 7 won 0 520 17841 70 71 63 71 116 116 undefined
+play 82 276 1377 4560 true
+V blade won 419 undefined 355 27.32
+blade 130 7 won 0 355 18196 70 71 64 71 116 117 undefined
+play 82 276 1377 4560 true
+V blade won 419 undefined 355 27.32
+blade 131 7 won 0 355 18551 70 71 65 71 116 117 undefined
+play 82 276 1377 4560 true
+V blade won 419 undefined 355 27.32
+blade 132 7 won 0 355 18906 70 71 65 71 117 117 undefined
+play 82 276 1394 4560 true
+V blade won 436 undefined 340 27.32
+blade 133 7 won 0 340 19246 70 72 65 71 117 117 undefined
+play 82 276 1394 4560 true
+V blade won 632 undefined 355 26.30
+blade 134 7 won 0 355 19601 70 72 66 71 117 117 undefined
+play 82 276 1394 4560 true
+V blade won 412 undefined 355 26.12
+blade 135 7 won 0 355 19956 71 72 66 71 117 117 undefined
+play 82 276 1394 4560 true
+V blade won 412 undefined 355 26.12
+blade 136 7 won 0 355 20311 71 72 67 71 117 117 undefined
+play 82 276 1394 4560 true
+V blade won 632 undefined 340 26.30
+blade 137 7 won 0 340 20651 72 72 67 71 117 117 undefined
+play 82 276 1394 4560 true
+V blade won 632 undefined 340 26.30
+blade 138 7 won 0 340 20991 72 72 68 71 117 117 undefined
+play 82 276 1394 4560 true
+V blade won 632 undefined 355 26.10
+blade 139 7 won 0 355 21346 72 72 68 72 117 117 undefined
+play 82 276 1411 4560 true
+V blade won 429 undefined 355 25.92
+blade 140 7 won 0 355 21701 72 73 68 72 117 117 undefined
+play 82 276 1411 4560 true
+V blade won 487 undefined 340 22.39
+blade 141 7 won 0 340 22041 72 73 68 73 117 117 undefined
+play 82 276 1428 4560 true
+V blade won 504 undefined 355 22.39
+blade 142 7 won 0 355 22396 72 74 68 73 117 117 undefined
+play 82 276 1428 4560 true
+V blade won 504 undefined 355 22.39
+blade 143 7 won 0 355 22751 72 74 68 74 117 117 undefined
+play 82 276 1428 4560 true
+V blade won 446 undefined 340 25.10
+blade 144 7 won 0 340 23091 72 74 69 74 117 117 undefined
+play 82 276 1445 4560 true
+V blade won 521 undefined 355 22.39
+blade 145 7 won 0 355 23446 72 75 69 74 117 117 undefined
+play 82 276 1445 4560 true
+V blade won 521 undefined 340 22.39
+blade 146 7 won 0 340 23786 72 75 69 75 117 117 undefined
+play 82 276 1462 4560 true
+V blade won 538 undefined 340 22.39
+blade 147 7 won 0 340 24126 72 76 69 75 117 117 undefined
+play 82 276 1462 4560 true
+V blade won 538 undefined 340 21.29
+blade 148 7 won 0 340 24466 72 76 69 76 117 117 undefined
+play 82 276 1462 4560 true
+V blade won 538 undefined 355 22.41
+blade 149 7 won 0 355 24821 72 76 70 76 117 117 undefined
+play 82 276 1479 4560 true
+V blade won 555 undefined 355 21.29
+blade 150 7 won 0 355 25176 72 77 70 76 117 117 undefined
+play 82 276 1479 4560 true
+V blade won 555 undefined 355 22.41
+blade 151 7 won 0 355 25531 72 77 70 77 117 117 undefined
+play 82 276 1496 4560 true
+V blade won 572 undefined 355 21.29
+blade 152 7 won 0 355 25886 72 78 70 77 117 117 undefined
+play 82 276 1496 4560 true
+V blade won 572 undefined 355 21.09
+blade 153 7 won 0 355 26241 72 78 70 78 117 117 undefined
+play 82 276 1513 4560 true
+V blade won 589 undefined 355 21.94
+blade 154 7 won 0 355 26596 72 79 70 78 117 117 undefined
+play 82 276 1513 4560 true
+V blade won 589 undefined 355 21.09
+blade 155 7 won 0 355 26951 72 79 70 78 117 117 undefined
+play 82 276 1513 4560 true
+V blade won 589 undefined 355 21.94
+blade 156 7 won 0 355 27306 73 79 70 78 117 117 undefined
+play 82 276 1513 4560 true
+V blade won 589 undefined 355 21.42
+blade 157 7 won 0 355 27661 74 79 70 78 117 117 undefined
+play 82 276 1513 4560 true
+V blade won 809 undefined 355 21.48
+blade 158 7 won 0 355 28016 74 79 70 79 117 117 undefined
+play 82 276 1513 4560 true
+V blade won 589 undefined 355 21.42
+blade 159 7 won 0 355 28371 74 79 70 79 117 117 undefined
+play 82 276 1513 4560 true
+V blade won 809 undefined 400 21.48
+blade 160 7 won 0 400 28771 75 79 70 79 117 117 undefined
+play 82 276 1513 4560 true
+V blade won 809 undefined 400 21.16
+blade 161 7 won 0 400 29171 76 79 70 79 117 117 undefined
+play 82 276 1530 4560 true
+V blade won 1042 undefined 400 20.20
+blade 162 7 won 0 400 29571 76 80 70 79 117 117 undefined
+play 82 276 1530 4560 true
+V blade won 1062 undefined 400 19.72
+blade 163 7 won 0 400 29971 77 80 70 79 117 117 undefined
+play 82 276 1530 4560 true
+V blade won 1062 undefined 400 19.72
+blade 164 7 won 0 400 30371 77 80 71 79 117 117 undefined
+play 82 276 1575 4740 true
+V blade won 445 undefined 870 24.27
+blade 165 8 won 0 870 31241 77 80 72 79 117 117 undefined
+play 82 276 1620 4740 true
+V blade won 772 undefined 570 24.43
+blade 166 8 won 0 570 31811 78 80 73 79 117 117 undefined
+play 82 276 1620 4740 true
+V blade won 772 undefined 570 24.43
+blade 167 8 won 0 570 32381 79 80 73 79 117 117 undefined
+play 82 276 1620 4740 true
+V blade won 772 undefined 595 24.27
+blade 168 8 won 0 595 32976 80 80 73 79 117 117 undefined
+play 82 276 1620 4740 true
+V blade won 534 undefined 595 25.66
+blade 169 8 won 0 595 33571 80 80 73 80 117 117 undefined
+play 82 276 1638 4740 true
+V blade won 552 undefined 595 25.66
+blade 170 8 won 0 595 34166 80 81 73 80 117 117 undefined
+play 82 276 1638 4740 true
+V blade won 552 undefined 595 25.66
+blade 171 8 won 0 595 34761 80 81 74 80 117 117 undefined
+play 82 276 1638 4740 true
+V blade won 552 undefined 595 25.66
+blade 172 8 won 0 595 35356 80 81 74 81 117 117 undefined
+play 82 276 1656 4740 true
+V blade won 570 undefined 570 25.66
+blade 173 8 won 0 570 35926 80 82 74 81 117 117 undefined
+play 82 276 1656 4740 true
+V blade won 570 undefined 595 25.66
+blade 174 8 won 0 595 36521 80 82 75 81 117 117 undefined
+play 82 276 1656 4740 true
+V blade won 570 undefined 595 25.51
+blade 175 8 won 0 595 37116 80 82 75 82 117 117 undefined
+play 82 276 1656 4740 true
+V blade won 570 undefined 570 25.51
+blade 176 8 won 0 570 37686 80 82 76 82 117 117 undefined
+play 82 276 1674 4740 true
+V blade won 588 undefined 595 25.51
+blade 177 8 won 0 595 38281 80 83 76 82 117 117 undefined
+play 82 276 1674 4740 true
+V blade won 588 undefined 595 25.51
+blade 178 8 won 0 595 38876 80 83 77 82 117 117 undefined
+play 82 276 1674 4740 true
+V blade won 544 undefined 570 23.95
+blade 179 8 won 0 570 39446 80 83 77 83 117 117 undefined
+play 82 276 1674 4740 true
+V blade won 588 undefined 595 25.51
+blade 180 8 won 0 595 40041 80 83 78 83 117 117 undefined
+play 82 276 1692 4740 true
+V blade won 562 undefined 595 23.95
+blade 181 8 won 0 595 40636 80 84 78 83 117 117 undefined
+play 82 276 1692 4740 true
+V blade won 562 undefined 570 23.95
+blade 182 8 won 0 570 41206 80 84 79 83 117 117 undefined
+play 82 276 1692 4740 true
+V blade won 562 undefined 570 23.80
+blade 183 8 won 0 570 41776 80 84 79 84 117 117 undefined
+play 82 276 1737 4780 true
+V blade won 386 undefined 1564 30.32
+blade 184 9 won 0 1564 43340 80 84 80 84 117 117 undefined
+play 82 276 1805 4780 true
+V blade won 819 undefined 1028 35.72
+blade 185 9 won 0 1028 44368 81 85 80 84 117 117 undefined
+play 82 276 1805 4780 true
+V blade won 1089 undefined 1028 34.24
+blade 186 9 won 0 1028 45396 82 85 80 84 117 117 undefined
+play 82 276 1805 4780 true
+V blade won 819 undefined 1160 35.57
+blade 187 9 won 0 1160 46556 83 85 80 84 117 117 undefined
+play 82 276 1805 4780 true
+V blade won 478 undefined 1028 32.01
+blade 188 9 won 0 1028 47584 84 85 80 84 117 117 undefined
+play 82 276 1805 4780 true
+V blade won 478 undefined 1160 32.33
+blade 189 9 won 0 1160 48744 85 85 80 84 117 117 undefined
+play 82 276 1805 4780 true
+V blade won 454 undefined 1028 30.47
+blade 190 9 won 0 1028 49772 85 85 80 85 117 117 undefined
+play 82 276 1824 4780 true
+V blade won 268 undefined 1028 30.47
+blade 191 9 won 0 1028 50800 85 86 80 86 117 117 undefined
+play 82 276 1824 4780 true
+V blade won 268 undefined 1160 30.32
+blade 192 9 won 0 1160 51960 86 86 80 86 117 117 undefined
+play 82 276 1843 4780 true
+V blade won 287 undefined 1028 30.32
+blade 193 9 won 0 1028 52988 86 87 80 86 117 117 undefined
+play 82 276 1843 4780 true
+V blade won 287 undefined 1160 30.32
+blade 194 9 won 0 1160 54148 87 87 80 86 117 117 undefined
+play 82 276 1843 4780 true
+V blade won 263 undefined 1160 29.22
+blade 195 9 won 0 1160 55308 87 87 80 88 117 117 undefined
+play 82 276 1862 4780 true
+V blade won 282 undefined 1160 29.22
+blade 196 9 won 0 1160 56468 87 88 80 88 117 117 undefined
+play 82 276 1862 4780 true
+V blade won 282 undefined 1160 29.22
+blade 197 9 won 0 1160 57628 88 88 80 88 117 117 undefined
+play 82 276 1881 4780 true
+V blade won 553 undefined 1160 31.19
+blade 198 9 won 0 1160 58788 89 89 80 88 117 117 undefined
+play 82 276 1881 4780 true
+V blade won 529 undefined 1160 29.80
+blade 199 9 won 0 1160 59948 89 89 80 89 117 117 undefined
+play 82 276 1900 4780 true
+V blade won 620 undefined 1160 29.80
+blade 200 9 won 0 1160 61108 89 90 81 89 117 117 undefined
+play 82 276 1900 4780 true
+V blade won 656 undefined 1160 28.62
+blade 201 9 won 0 1160 62268 89 90 81 89 117 118 undefined
+play 82 276 1900 4780 true
+V blade won 656 undefined 1160 28.62
+blade 202 9 won 0 1160 63428 89 90 81 89 118 118 undefined
+play 82 276 1900 4780 true
+V blade won 656 undefined 1160 28.32
+blade 203 9 won 0 1160 64588 90 90 81 89 118 118 undefined
+play 82 276 1900 4780 true
+V blade won 656 undefined 1204 28.17
+blade 204 9 won 0 1204 65792 90 90 82 90 118 118 undefined
+play 82 276 1900 4780 true
+V blade won 542 undefined 1204 29.35
+blade 205 9 won 0 1204 66996 90 90 83 90 118 118 undefined
+play 82 276 1900 4780 true
+V blade won 656 undefined 1204 28.17
+blade 206 9 won 0 1204 68200 90 90 85 90 118 118 undefined
+play 82 276 1900 4780 true
+V blade won 542 undefined 1160 29.35
+blade 207 9 won 0 1160 69360 90 90 86 90 118 118 undefined
+play 82 276 1900 4780 true
+V blade won 656 undefined 1160 28.17
+blade 208 9 won 0 1160 70520 90 90 88 90 118 118 undefined
+play 82 276 1945 5010 true
+V blade dying 0 356561.278 320 32.80
+blade 209 10 dying 0 320 70840 90 90 90 90 118 118 356561.278
+play 82 276 1945 5010 true
+V blade dying 0 345144.958 320 33.45
+blade 210 10 dying 0 320 71160 90 90 90 90 118 118 345144.958
+play 82 276 1900 4780 true
+V blade won 656 undefined 1204 28.17
+blade 211 9 won 0 1204 72364 90 90 90 90 118 118 undefined
+play 82 276 1945 5010 true
+V blade dying 0 351624.958 320 33.45
+blade 212 10 dying 0 320 72684 90 90 90 90 118 118 351624.958
+play 82 276 1945 5010 true
+V blade dying 0 342207.361 320 35.66
+blade 213 10 dying 0 320 73004 90 90 90 90 118 119 342207.361
+play 82 276 1900 4780 true
+V blade won 440 undefined 1248 32.49
+blade 214 9 won 0 1248 74252 90 90 90 90 118 119 undefined
+play 82 276 1945 5010 true
+V blade dying 0 349551.361 320 33.45
+blade 215 10 dying 0 320 74572 90 90 90 90 118 119 349551.361
+play 82 276 1945 5010 true
+V blade dying 0 352327.681 240 32.80
+blade 216 10 dying 0 240 74812 90 90 90 90 119 119 352327.681
+play 82 276 1900 4780 true
+V blade won 440 undefined 1204 32.49
+blade 217 9 won 0 1204 76016 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V blade dying 0 342207.361 240 35.66
+blade 218 10 dying 0 240 76256 90 90 90 90 119 119 342207.361
+play 82 276 1945 5010 true
+V blade dying 0 352327.681 320 32.80
+blade 219 10 dying 0 320 76576 90 90 90 90 119 119 352327.681
+play 82 276 1900 4780 true
+V blade won 440 undefined 1204 32.49
+blade 220 9 won 0 1204 77780 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V blade dying 0 354487.681 240 32.80
+blade 221 10 dying 0 240 78020 90 90 90 90 119 119 354487.681
+play 82 276 1945 5010 true
+V blade dying 0 355132.801 240 33.70
+blade 222 10 dying 0 240 78260 90 90 90 90 119 119 355132.801
+play 82 276 1900 4780 true
+V blade won 440 undefined 1248 32.49
+blade 223 9 won 0 1248 79508 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V blade dying 0 335727.361 240 35.66
+blade 224 10 dying 0 240 79748 90 90 90 90 119 119 335727.361
+play 82 276 1945 5010 true
+V blade dying 0 345553.921 240 32.55
+blade 225 10 dying 0 240 79988 90 90 90 90 119 119 345553.921
+play 82 276 1900 4780 true
+V blade won 440 undefined 1204 32.49
+blade 226 9 won 0 1204 81192 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V blade dying 0 344367.361 320 35.66
+blade 227 10 dying 0 320 81512 90 90 90 90 119 119 344367.361
+play 82 276 1945 5010 true
+V blade dying 0 354487.681 320 32.80
+blade 228 10 dying 0 320 81832 90 90 90 90 119 119 354487.681
+play 82 276 1900 4780 true
+V blade won 440 undefined 1248 32.49
+blade 229 9 won 0 1248 83080 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V blade dying 0 350167.681 320 32.80
+blade 230 10 dying 0 320 83400 90 90 90 90 119 119 350167.681
+play 82 276 1945 5010 true
+V blade dying 0 354487.681 320 32.80
+blade 231 10 dying 0 320 83720 90 90 90 90 119 119 354487.681
+play 82 276 1900 4780 true
+V blade won 440 undefined 1204 32.82
+blade 232 9 won 0 1204 84924 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V blade dying 0 344367.361 320 35.66
+blade 233 10 dying 0 320 85244 90 90 90 90 119 119 344367.361
+play 82 276 1945 5010 true
+V blade dying 0 350167.681 320 32.80
+blade 234 10 dying 0 320 85564 90 90 90 90 119 119 350167.681
+play 82 276 1900 4780 true
+V blade won 440 undefined 1248 32.49
+blade 235 9 won 0 1248 86812 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V blade dying 0 352327.681 320 32.80
+blade 236 10 dying 0 320 87132 90 90 90 90 119 119 352327.681
+play 82 276 1945 5010 true
+V blade dying 0 348687.361 320 35.66
+blade 237 10 dying 0 320 87452 90 90 90 90 119 119 348687.361
+play 82 276 1900 4780 true
+V blade won 440 undefined 1204 32.49
+blade 238 9 won 0 1204 88656 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V blade dying 0 354487.681 320 32.80
+blade 239 10 dying 0 320 88976 90 90 90 90 119 119 354487.681
+play 82 276 1945 5010 true
+V blade dying 0 349873.921 240 32.55
+blade 240 10 dying 0 240 89216 90 90 90 90 119 119 349873.921
+play 82 276 1900 4780 true
+V blade won 440 undefined 1204 32.49
+blade 241 9 won 0 1204 90420 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V blade dying 0 337887.361 320 35.66
+blade 242 10 dying 0 320 90740 90 90 90 90 119 119 337887.361
+play 82 276 1945 5010 true
+V blade dying 0 350167.681 320 32.80
+blade 243 10 dying 0 320 91060 90 90 90 90 119 119 350167.681
+play 82 276 1900 4780 true
+V blade won 440 undefined 1248 32.82
+blade 244 9 won 0 1248 92308 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V blade dying 0 352327.681 320 32.80
+blade 245 10 dying 0 320 92628 90 90 90 90 119 119 352327.681
+play 82 276 1945 5010 true
+V blade dying 0 347713.921 240 32.55
+blade 246 10 dying 0 240 92868 90 90 90 90 119 119 347713.921
+play 82 276 1900 4780 true
+V blade won 440 undefined 1248 32.82
+blade 247 9 won 0 1248 94116 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V blade dying 0 347713.921 320 32.55
+blade 248 10 dying 0 320 94436 90 90 90 90 119 119 347713.921
+play 82 276 1945 5010 true
+V blade dying 0 349551.361 320 33.45
+blade 249 10 dying 0 320 94756 90 90 90 90 119 119 349551.361
+play 82 276 1900 4780 true
+V blade won 440 undefined 1204 32.82
+blade 250 9 won 0 1204 95960 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V blade dying 0 347391.361 320 33.45
+blade 251 10 dying 0 320 96280 90 90 90 90 119 119 347391.361
+play 82 276 1945 5010 true
+V blade dying 0 351711.361 240 33.45
+blade 252 10 dying 0 240 96520 90 90 90 90 119 119 351711.361
+play 82 276 1900 4780 true
+V blade won 440 undefined 1248 32.49
+blade 253 9 won 0 1248 97768 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V blade dying 0 350167.681 240 32.80
+blade 254 10 dying 0 240 98008 90 90 90 90 119 119 350167.681
+play 82 276 1945 5010 true
+V blade dying 0 349551.361 320 33.45
+blade 255 10 dying 0 320 98328 90 90 90 90 119 119 349551.361
+play 82 276 1900 4780 true
+V blade won 440 undefined 1204 32.49
+blade 256 9 won 0 1204 99532 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V blade dying 0 354487.681 320 32.80
+blade 257 10 dying 0 320 99852 90 90 90 90 119 119 354487.681
+play 82 276 1945 5010 true
+V blade dying 0 344367.361 320 35.66
+blade 258 10 dying 0 320 100172 90 90 90 90 119 119 344367.361
+play 82 276 1900 4780 true
+V blade won 440 undefined 1248 32.49
+blade 259 9 won 0 1248 101420 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V blade dying 0 352327.681 400 32.80
+blade 260 10 dying 0 400 101820 90 90 90 90 119 119 352327.681
+play 82 276 1945 5010 true
+V blade dying 0 350167.681 240 32.80
+blade 261 10 dying 0 240 102060 90 90 90 90 119 119 350167.681
+play 82 276 1900 4780 true
+V blade won 440 undefined 1248 32.82
+blade 262 9 won 0 1248 103308 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V blade dying 0 349551.361 320 33.45
+blade 263 10 dying 0 320 103628 90 90 90 90 119 119 349551.361
+play 82 276 1945 5010 true
+V blade dying 0 345231.361 320 33.45
+blade 264 10 dying 0 320 103948 90 90 90 90 119 119 345231.361
+play 82 276 1900 4780 true
+V blade won 440 undefined 1248 32.82
+blade 265 9 won 0 1248 105196 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V blade dying 0 354193.921 320 32.55
+blade 266 10 dying 0 320 105516 90 90 90 90 119 119 354193.921
+play 82 276 1945 5010 true
+V blade dying 0 347713.921 320 32.55
+blade 267 10 dying 0 320 105836 90 90 90 90 119 119 347713.921
+play 82 276 1900 4780 true
+V blade won 440 undefined 1204 32.82
+blade 268 9 won 0 1204 107040 90 90 90 90 119 119 undefined
+play 82 276 1945 5010 true
+V blade dying 0 347713.921 240 32.55
+blade 269 10 dying 0 240 107280 90 90 90 90 119 119 347713.921
+play 82 276 1945 5010 true
+V blade dying 0 354193.921 240 32.55
+blade 270 10 dying 0 240 107520 90 90 90 90 119 119 354193.921
+END blade 9 107520 33160

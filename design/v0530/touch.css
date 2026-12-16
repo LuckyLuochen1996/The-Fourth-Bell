@@ -1,0 +1,114 @@
+#combatPad{display:none}
+@media(pointer:coarse){
+#combatPad{display:block;pointer-events:none}
+#hud #skills,#hud #magic,#hud #pulse,#hud .ward,#hud #perks,#hud #area,#hud #reload{display:none!important}
+#hud #mini{left:42%;top:1.4%;width:15%;height:6cqw}
+#hud #boss{bottom:1%;left:40%;width:20%;font-size:1.3cqw}
+#hud #secret,#hud #fieldForge{width:6.5cqw!important;height:6.5cqw!important}
+#hud #fieldForge{left:46.75%}
+#tune,#lock,#mixOpen{font-size:0;width:4.8cqw;height:4.8cqw}
+#tune:after,#lock:after,#mixOpen:after{font-size:2.35cqw;content:'✥'}
+#lock:after{content:'◎'}
+#lock[aria-pressed=false]:after{content:'➝'}
+#mixOpen:after{content:'♫'}
+#tuning header,#tuning .padTools{height:5.45cqw;font-size:1.65cqw}
+#tuning button{padding:.32em .65em}
+#safeStrip{top:20%;left:44%;width:12%;text-align:center}
+#combatPad>button,#stickThumb{opacity:var(--fade)}
+#tuning #combatPad #portraitThumb{display:none}
+#tuning #combatPad button{padding:0;margin:0}
+#combatPad{position:absolute;inset:0;container-type:size;--c:#ffbf68;--bg:#873318}
+#combatPad.cold{--c:#92faff;--bg:#145087}
+#combatPad button,#stickThumb{pointer-events:auto;touch-action:none}
+#combatPad>button,#stickThumb,#portraitThumb{position:absolute;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;padding:0;background:radial-gradient(circle at 50% 0%,#396077b8,#041021d9 75%);color:#f8ecd4;border:.4cqh solid #eac68e;box-shadow:0 0 0 .5cqh #01131dab,inset 0 0 0 .72cqh #00112099,0 .6cqh 2cqh #0008;display:grid;place-items:center;font:bold 3.3cqh "Microsoft YaHei";overflow:hidden}
+#combatPad button.hit{filter:brightness(1.65);scale:.96;transform-origin:0 0}
+#combatPad>button svg{width:65%;filter:drop-shadow(0 .3cqh .35cqh #001321)}
+#combatPad #mainFire,#combatPad [id^=ability]{border-color:var(--c);background:radial-gradient(circle at 50% 72%,var(--bg),#082032e8 78%);color:#fff1cf}
+#combatPad #mainFire{border:.95cqh double var(--c);box-shadow:inset 0 0 2cqh var(--c),0 0 0 .7cqh #001221ac,0 0 2.4cqh #0007}
+#combatPad [id^=ability] b{color:var(--c);font-size:3.6cqh}
+#combatPad [id^=ability] i,#combatPad [id^=ability] span{position:absolute;inset:0;display:grid;place-items:center}
+#combatPad [id^=ability] span{font:bold 5cqh Consolas;text-shadow:0 0 1cqh black}
+#combatPad [data-wait="1"]{filter:grayscale(1)}
+#combatPad [data-wait="1"] b{opacity:.18}
+#combatPad [data-wait="1"] i{background:conic-gradient(#030711ec var(--s),#d7f5f237 0)}
+#combatPad #swapIt svg{margin-top:-20%;width:50%}
+#swapIt small{position:absolute;bottom:2%;font:bold 4cqh Arial}
+#combatPad #stickThumb{width:32cqh;left:13%;top:77%;background:radial-gradient(#07182777,#04122485);border:.4cqh solid #96e4e68a;color:#ffe5ac}
+#stickThumb:after{content:"◀　　　　 ▶";position:absolute;font-size:2.9cqh;white-space:pre;pointer-events:none}
+#stickThumb:before{content:"▼";position:absolute;bottom:5%;font-size:3cqh}
+#stickThumb i{width:40%;height:40%;background:radial-gradient(#427984,#0a293ed9);border:.5cqh double #aaffef;border-radius:50%;z-index:2}
+#combatPad #portraitThumb{width:14cqh!important;height:14cqh!important;left:5.3%;top:9.6%;image-rendering:auto;border-color:#eace92}
+#hud #stats{left:9%;top:4%;width:18%;height:11%;padding-left:1.25cqw}
+#oreHud{left:10%}
+#combatPad #blockIt,#combatPad #pulseIt{border-color:#87f8e5;color:#97ffe6}
+#combatPad #jumpIt,#combatPad #dodgeIt{border-color:#bfdde7}
+#combatPad [id^=ability] b{display:grid;place-items:center;position:absolute;inset:0}
+#combatPad [id^=ability] b svg{width:78%;filter:drop-shadow(0 0 1.1cqh var(--bg)) drop-shadow(0 .4cqh .18cqh #010919)}
+#combatPad .cut{fill:#08162e;stroke:none}
+#combatPad [data-wait="1"] b{opacity:.67}
+#combatPad [data-wait="1"] i{background:conic-gradient(#010711b8 var(--s),#d7f5f234 0)}
+#combatPad [id^=ability] span{-webkit-text-stroke:.12cqh #10161d;text-shadow:0 .35cqh .48cqh #000,0 0 1cqh #000;color:white}
+#hud #secret,#hud #fieldForge{font-size:0!important;width:12cqh;height:12cqh;border-radius:50%}
+#hud #secret:after,#hud #fieldForge:after{content:'✧';font-size:7cqh}
+#hud #fieldForge:after{content:'⚒'}
+.loadingMag svg{animation:turnMag .86s linear infinite}
+@keyframes turnMag{to{transform:rotate(360deg)}}
+
+#combatPad #ability0{--c:#ffb845;--bg:#b04209}
+#combatPad #ability1{--c:#ff7761;--bg:#a71026}
+#combatPad #ability2{--c:#ffe687;--bg:#ad6400}
+#combatPad.cold #ability0{--c:#63ffef;--bg:#057a88}
+#combatPad.cold #ability1{--c:#62caff;--bg:#073fbc}
+#combatPad.cold #ability2{--c:#c8aaff;--bg:#5421bb}
+#combatPad [id^=ability] b svg{width:89%;filter:drop-shadow(0 .45cqh .26cqh #010815) drop-shadow(0 0 .53cqh var(--bg))}
+#combatPad [id^=ability]{box-shadow:0 0 0 .45cqh #011320, inset 0 0 0 .56cqh #031325, inset 0 0 2.8cqh var(--bg);border-width:.49cqh}
+#combatPad>button{transition:box-shadow .13s,border-color .13s}
+#combatPad>button.hit{scale:1;filter:brightness(1.3)}
+#combatPad>button.hit svg{transform:scale(.89)}
+#combatPad .pressWave{position:absolute;pointer-events:none;aspect-ratio:1;translate:-50% -50%;border:.65cqh solid;border-radius:50%;box-shadow:0 0 1.6cqh currentColor,inset 0 0 1.5cqh currentColor}
+#combatPad>button.veil,#combatPad #stickThumb.veil{background:#07162b25!important;box-shadow:inset 0 0 0 .4cqh #04162f58!important;border-color:#fff6d585!important}
+#combatPad>button.veil svg,#combatPad>button.veil small,#combatPad #stickThumb.veil i{opacity:.49}
+#combatPad>button.veil.hit svg,#combatPad #stickThumb.veil:active i{opacity:.79}
+#combatPad [data-wait="1"].veil i{opacity:.48}
+#combatPad [data-wait="1"] b{opacity:.78}
+#combatPad [data-wait="1"] span{font-size:4.6cqh}
+body #passIntro{font-size:0;padding:1cqw}
+#passIntro:before{content:"▶▶";font-size:2cqw}
+@media(prefers-reduced-motion:reduce){#combatPad .pressWave{display:none}}
+#combatPad #mainFire.veil{border-color:var(--c)!important;box-shadow:inset 0 0 1.3cqh #0a182acc,0 0 .7cqh #001725!important}
+#combatPad #mainFire.veil svg{opacity:.75;filter:drop-shadow(0 .4cqh .38cqh #000) drop-shadow(0 0 .28cqh #000)}
+#combatPad #stickThumb.veil{border-color:#95ffdfaa!important}
+#combatPad #stickThumb.veil i{border-color:#eefffb;opacity:.58}
+
+
+}@media not (pointer:coarse){
+ #hud:has(#perks:not(:empty)) #oreHud{top:19%}
+ #skills button{min-width:10.4cqw}
+}
+@media(pointer:coarse){
+ #mainKeys #start kbd{display:none}
+ #hud.duel #mini{left:28%;width:5.4cqw;height:5.4cqw;top:1.6%;border:1px solid #98b7ac80;background:#07192ac7}
+ #hud.duel #mini canvas{display:none}
+ #hud.duel #mini:after{content:"";position:absolute;inset:20%;background:#ffe1a8;clip-path:polygon(0 17%,31% 2%,67% 17%,100% 2%,100% 83%,67% 98%,31% 83%,0 98%,0 17%,9% 24%,9% 84%,27% 75%,27% 15%,9% 24%,0 17%,36% 14%,36% 75%,62% 86%,62% 25%,36% 14%,72% 25%,72% 85%,91% 76%,91% 15%,72% 25%)}
+ #hud.duel #boss{pointer-events:none;left:34.3%;width:30%;height:auto;bottom:auto;top:1.55%;padding:.45cqw .76cqw .65cqw;background:linear-gradient(90deg,#060f20bb,#111426f5,#060f20bb);border:1px solid #e2be7b6b;border-radius:.42cqw;transition:opacity .13s}
+ #hud.duel #boss span{display:flex;align-items:center;justify-content:space-between;gap:.4cqw;font-size:1.4cqw;color:#ffe4ad;font-weight:700}
+ #hud.duel #boss small{font:600 1.22cqw Consolas,monospace;color:#f0f3fc;margin:0}
+ #hud.duel #boss div{height:.65cqw;background:#301d32}
+ #hud.duel #boss i{background:linear-gradient(#ffad79,#ed5d49 55%,#bc3341)}
+ #hud.duel #boss.barrier i{background:linear-gradient(#fff7af,#f0b635)}
+ #hud.duel #boss.ghost{opacity:.27}
+ #combatPad .overHero{opacity:calc(var(--fade) * .39)!important}
+ #combatPad #stickThumb.overHero i{background:transparent;box-shadow:none;opacity:.47}
+ #combatPad .overHero.hit,#combatPad #stickThumb.overHero:active{opacity:calc(var(--fade) * .7)!important}
+ #combatPad>button,#combatPad #stickThumb{transition:opacity .09s,border-color .12s}
+}
+
+@media(pointer:coarse){#dialog kbd{display:none}}
+@media(pointer:coarse){
+ #dialog:has(#options .look){background:radial-gradient(ellipse at center,#061326fa,#041122d9 62%,#040b19ac);place-items:center}
+ #dialog:has(.look) #info{font-size:1.75cqw;max-width:84cqw;line-height:1.55;margin:.85em auto 1.18em;max-height:13cqw;overflow:auto;touch-action:pan-y}
+ #dialog:has(.look) h2{font-size:4.2cqw;letter-spacing:.12em}
+ #dialog #options:has(.look){display:grid;width:73cqw;grid-template-columns:repeat(3,1fr);font-size:1.9cqw;gap:1cqw}
+ #dialog #options:has(.look) button{min-height:6.15cqw;padding:.44em .35em;border-radius:.45cqw;justify-content:center;font-size:inherit}
+ #dialog #options:has(.look) .look{min-width:0;background:#0d2935;border-color:#56b8ac80}
+}

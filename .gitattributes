@@ -1,0 +1,6 @@
+# Preserve authored byte sequences for the signed playtest asset comparison.
+* -text
+*.png binary
+*.webp binary
+*.jpg binary
+voices.js -diff

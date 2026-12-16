@@ -1,0 +1,13 @@
+apply plugin: 'com.android.application'
+android {
+ namespace 'com.fernfall.fourthbell'
+ compileSdk 34
+ defaultConfig {
+  applicationId 'com.fernfall.fourthbell.preview'
+  minSdk 26
+  targetSdk 34
+  versionCode 59001
+  versionName '0.59.0-test1'
+ }
+ androidResources { noCompress += ['png','webp','js'] }
+}

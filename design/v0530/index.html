@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>第四声钟 · 夜班 | The Fourth Bell 0.50.1</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="screen">
+  <div id="world"></div>
+  <canvas id="entrance" width="1280" height="720" hidden></canvas>
+  <button id="passIntro" hidden>跳过　›</button>
+  <div id="hud" hidden><div id="skills" hidden><button id="s1"></button><button id="s2"></button><button id="s3"></button></div><button id="mini" title="展开地图 · Tab" aria-label="展开地图"><canvas width="268" height="108"></canvas></button>
+    <div id="stats">
+      <div class="gauges">
+        <div class="life"><svg viewBox="0 0 16 14" aria-hidden="true"><path fill="#ff5363" d="M2 1h4v2h4V1h4v2h2v5h-2v2h-2v2h-2v2H6v-2H4v-2H2V8H0V3h2Z"/><path fill="#ffbeb4" d="M2 3h3v2H2Z"/></svg><b id="health"></b><strong id="hp"></strong></div>
+        <div class="ammo"><svg viewBox="0 0 17 14" fill="#ffbe57" aria-hidden="true"><path d="M1 4 3 1l2 3v7H1Zm5 0 2-3 2 3v7H6Zm5 0 2-3 2 3v7h-4ZM1 12h14v2H1Z"/></svg><strong id="clip"></strong><span id="reserve"></span><em id="reload"></em><span id="guard"></span></div>
+        <div id="cool"><i></i></div>
+      </div>
+      <div id="pulse" class="pulseDial" role="img" aria-label="潮汐脉冲"><i></i><b></b><span></span><small>L</small></div>
+      <div id="ward" class="ward">H</div><div id="magic"></div><div id="perks"></div>
+    </div>
+    <button id="fieldForge" hidden>入口锻造　B</button><div id="area"></div><span id="oreHud"></span>
+    <div id="boss" hidden><span><b></b><small></small></span><div><i></i></div></div>
+    <button id="secret" data-key="KeyE" hidden></button>
+    <div id="notice"></div>
+    <div id="combatPad"></div>
+  </div>
+  <section id="home">
+    <div class="terminal">
+      <div class="railName"><i></i>THE FOURTH BELL<i></i></div>
+      <h1>第四声钟</h1>
+      <div class="origin"><b>零号</b><span>汐灯站</span><i></i><span>夜班巡卫</span></div>
+      <div id="mainKeys">
+       <button id="start">开始夜班</button>
+       <button id="newRun" hidden>重新开始夜班</button>
+       <button id="campOpen">巡卫营地</button><button id="bookOpen">巡卫手札</button>
+       <button id="prefsOpen">游戏设置</button><button id="creditsOpen">制作记录</button>
+      </div>
+      <div id="record"></div>
+    </div>
+    <footer class="stationFoot"><span>V0.50.1</span><button id="listenTitle">▷　长夜未尽</button><button id="leaveOpen">退出</button></footer>
+
+    <div hidden>
+    <button id="paths"></button>
+    <button hidden id="tenth">星烬王城　▶ 独立重访</button>
+    <button hidden id="ninth">金曜星台　▶ 独立重访</button>
+    <button hidden id="eighth">绯灯云市　▶ 独立重访</button>
+    <button hidden id="seventh">霞帆盐港　▶ 独立重访</button>
+    <button hidden id="sixth">蜜阳花田　▶ 独立重访</button>
+    <button hidden id="fifth">晴岚峡道　▶ 独立重访</button>
+    <button hidden id="fourth"></button>
+    <button id="trip"></button>
+    <button id="smith">营地锻炉 <kbd>B</kbd></button>
+    </div>
+  </section>
+  <dialog id="station" aria-labelledby="stationHeading"><header><div id="stationLabel"></div><h2 id="stationHeading"></h2><button id="stationClose">返回　×</button></header><div id="stationBody"></div></dialog>
+  <section id="folio" hidden><div class="brand">THE FOURTH BELL　/　巡迹路线</div><h2>选择下一趟巡迹</h2>
+   <p>登上高台，收集菱形巡印。每种巡迹有七处，分路可跨局补齐。已有存档保留出发时的路线。</p>
+   <div id="pathList"></div><button id="closePaths" class="secondary">返回</button>
+  </section>
+  <section id="dialog" hidden>
+    <div class="modal">
+      <div class="brand" id="kicker"></div>
+      <h2 id="heading"></h2>
+      <p id="info"></p>
+      <div id="entries" hidden></div>
+      <div id="options"></div>
+      <button id="reroll" hidden>信标刷新一次　<kbd>R</kbd></button>
+    </div>
+  </section>
+  <output id="share" hidden></output><button id="skip" hidden>跳过　↵</button>
+  <section id="tuning" hidden>
+    <header><b>触控布局</b><span id="tip">拖动按键调整位置</span><button id="resetPad">重置</button><button id="applyPad">保存</button></header>
+    <div class="padTools">
+      <button id="sidePad"></button><label>大小 <input id="padSize" type="range" min="85" max="115" step="5"></label>
+      <label>透明度 <input id="padFade" type="range" min="35" max="100" step="5"></label><button id="lite"></button>
+    </div>
+    <div id="safeStrip">互动及首领状态保留区</div>
+  </section>
+  <nav>
+    <button id="tune" title="触控设置" aria-label="触控设置">键</button>
+    <button id="lock" title="前方辅助 / 平射 Q" aria-pressed="true">辅助</button>
+    <button id="mixOpen" title="声音设置" aria-label="声音设置">音</button>
+    <button id="audio" title="静音 M" aria-label="开关音效"></button>
+    <button id="fullscreen" title="全屏 F" aria-label="切换全屏">⛶</button>
+    <button id="pause" hidden title="暂停 Esc" aria-label="暂停">Ⅱ</button>
+  </nav>
+  <section id="atlas" hidden><header><b></b><span class="survey"></span><button id="fold">收起　×</button></header><canvas width="1152" height="492"></canvas><footer></footer></section>
+  <section id="shop" hidden></section>
+<dialog id="mixPanel"><form method="dialog"><small>THE FOURTH BELL　 /　 AUDIO</small><h2>声音设置</h2>
+<div id="tracks"></div><p>《月下孤灯》　／　《月影猎杀》</p>
+<button id="mixReset" type="button">恢复默认</button> <button id="mixDone">完成</button></form></dialog>
+<div id="loading">第四声钟　·　载入十境画卷…</div></main>
+<div hidden id="sheets"></div><script src="art-assets.js"></script>
+<div id="rotate">请横屏体验 · 第四声钟</div>
+<script src="voices.js"></script><script src="game.js"></script>
+</body>
+</html>
+

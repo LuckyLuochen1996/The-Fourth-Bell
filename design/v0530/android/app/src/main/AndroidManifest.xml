@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+ <application android:label="第四声钟 · 试玩" android:icon="@drawable/bell" android:hardwareAccelerated="true" android:allowBackup="false" android:usesCleartextTraffic="false" android:theme="@android:style/Theme.Material.NoActionBar.Fullscreen">
+ <activity android:name=".MainActivity" android:screenOrientation="sensorLandscape" android:configChanges="screenSize|smallestScreenSize|orientation|keyboardHidden|uiMode" android:exported="true">
+ <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+ </activity>
+ </application>
+</manifest>

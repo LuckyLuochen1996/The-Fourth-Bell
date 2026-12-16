@@ -1,0 +1,43 @@
+#screen #shop{padding:0;color:#ffedca;background:#061520;font:bold 2cqw "Microsoft YaHei",sans-serif;overflow:hidden;--mint:#79ffdb}
+#shop .foundry{position:absolute;left:0;top:9.5%;width:58%;height:78%;overflow:hidden}
+.foundry img,.foundry canvas{position:absolute;width:100%;height:100%;inset:0;image-rendering:auto}
+.foundry img.concept{width:172.42%;height:128.21%;top:-12.18%}
+#shop .fTop,.fTabs{position:absolute;display:flex;align-items:center;gap:2cqw;width:100%;height:9.5%;padding:0 2%;background:linear-gradient(100deg,#112839,#04111e);border-bottom:.12cqw solid #d49e5e}
+.fTop strong{font-size:2.65cqw;margin-right:auto}
+.fTop svg{width:3.6cqw;margin-right:1.3cqw;vertical-align:middle}
+#shop .fTop button,#shop #album,#shop #survival,.ranks button,#cancel{border:.12cqw solid #b49159;padding:.38cqw 1cqw;font-size:1.73cqw;background:#081c2a}
+#shop .fTop button{height:86%}
+#shop button:hover,#shop button:focus-visible,#shop .chosen{color:var(--mint);border-color:var(--mint)}
+.fTabs{width:58%;bottom:0;height:12.5%;gap:0;padding:0;border-top:1px solid #cca967}
+.fTabs button{flex:1;font-size:2.19cqw;height:87%;border-bottom:.38cqw solid transparent}
+.fTabs button[aria-pressed=true]{color:var(--mint);border-color:currentColor;background:linear-gradient(transparent,#4dfecd21)}
+.ticket{position:absolute;right:1.2%;top:12%;width:39.5%;height:85%;padding:1.4cqw 2cqw;display:flex;flex-direction:column;justify-content:space-between;background:radial-gradient(ellipse at top,#11293a,#051622 70%);border:.32cqw double #edb773;box-shadow:inset 0 0 0 .45cqw #071827,inset 0 0 0 .55cqw #b97a3f;border-radius:1.35cqw}
+.fTitle,.measure,.fActions,.steps,.amount,.fCost,.fNote,.ranks{display:flex;align-items:center;justify-content:center;gap:1cqw}
+.fTitle{font-size:4.4cqw;border-bottom:.15cqw dashed #d1a063;justify-content:flex-start;padding-bottom:.6cqw}
+.fTitle small{font-size:1.8cqw;background:#312621;border:1px solid #d5a566;padding:.23em .56em}
+#album{margin-left:auto;min-height:4.2cqw}
+.amount{font-size:3.6cqw;gap:2cqw}
+.ticket i{font-style:normal;color:var(--mint)}
+.measure,.fCost{background:#ffffff08;padding:.78cqw .5cqw;border:1px solid #7a684b;white-space:nowrap}
+.measure span{margin-right:auto;font-size:1.7cqw}
+.fCost{border:.25cqw double #d19656;font-size:2.18cqw}
+.steps{gap:1.6cqw}
+.steps b{width:1.36cqw;height:1.36cqw;border:.21cqw solid #827f79;transform:rotate(45deg)}
+.steps .done{background:var(--mint);border-color:var(--mint)}
+.fNote{font-size:1.57cqw;text-align:center;color:#e9c688;min-height:2cqw}
+#shop #buy{flex:1;height:6.1cqw;font-size:3cqw;background:linear-gradient(115deg,#90ffda,#55d8c8);color:#052132;clip-path:polygon(3% 0,97% 0,100% 15%,100% 85%,97% 100%,3% 100%,0 85%,0 15%)}
+#shop #buy:disabled{font-size:2.25cqw;background:#23404c;color:#d5dfda}
+#shop #buy:hover{filter:brightness(1.12)}
+#shop #cancel{height:5.9cqw}
+.ranks{flex-wrap:wrap;gap:.5cqw;padding:.9cqw 0}
+.ranks button{width:18%;height:4.3cqw;padding:0}
+.perksList{flex:1;font-size:1.66cqw;overflow:auto}
+.perksList,.perksList *{touch-action:pan-y}
+.perksList p{margin:0;padding:.58em 0;border-bottom:1px solid #c4976444}
+.perksList b{color:#f7b369;margin-right:1em}
+.perksList .got{color:#72ffe0}
+#shop #survival,.previewRank{position:absolute;bottom:15%;left:2%;padding:.65cqw 1.2cqw;background:#041620ed;color:#fff2cc}
+.previewRank{left:auto;right:44%;font-size:1.72cqw}
+.perksList{scrollbar-width:thin;scrollbar-color:#b79253 #091627}
+.perksList p.previewing{background:linear-gradient(90deg,#d29d4d30,transparent);box-shadow:inset .27cqw 0 #e8ba6e;padding-left:.68cqw}
+.perksList p.previewing b{color:#ffe3a0}
